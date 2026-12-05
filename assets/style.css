@@ -87,6 +87,7 @@ details.lang-menu li a[aria-current] { color: var(--brand); font-weight: 700; }
 .hero p.langs { font-size: 14px; color: var(--muted); margin: -16px auto 24px; }
 .hero p.langs a { color: var(--muted); }
 .hero p.langs strong { color: var(--text); }
+.hero p.stores-note { font-weight: 700; font-size: 17px; color: var(--text); margin: 0 0 14px; }
 .pills { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin-bottom: 32px; }
 .pill { background: var(--brand-soft); color: var(--brand); font-weight: 700; font-size: 14px; padding: 6px 14px; border-radius: 999px; }
 
@@ -155,6 +156,14 @@ section p.sub { color: var(--muted); margin: 0 0 28px; max-width: 680px; }
 .steps li { margin: 0 0 12px; }
 .small-note { color: var(--muted); font-size: 14px; margin: 0; }
 .hero-shot { margin: 0 auto; width: 240px; }
+/* The sync section: both phones right after one tap on Sync – yours in front on the right, your partner's behind on
+   the left and lower, so its message and Sync button show too (5 December 2026). */
+.pair-shot { margin: 0 auto; width: min(400px, 100%); text-align: center; }
+.pair-shot .pair { position: relative; aspect-ratio: 400 / 640; }
+.pair-shot .shot { position: absolute; width: 57.5%; }
+.pair-shot .back { left: 0; bottom: 0; }
+.pair-shot .front { right: 0; top: 0; z-index: 1; box-shadow: 0 14px 34px rgba(0, 0, 0, 0.22); }
+.pair-shot figcaption { margin-top: 12px; font-weight: 700; font-size: 15px; }
 @media (max-width: 760px) { .split { grid-template-columns: 1fr; } }
 
 /* Privacy block */
