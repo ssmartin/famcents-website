@@ -273,3 +273,16 @@ dialog.lightbox img { max-width: 92vw; max-height: 92vh; width: auto; height: au
 .lb-btn:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; }
 @media (max-width: 560px) { .lb-prev, .lb-next { top: auto; bottom: 20px; transform: none; } }
 .note.offer { font-weight: 600; }
+
+/* Price offer banner: same look as the privacy section */
+.note.offer {
+  position: relative; padding: 18px 20px 18px 76px; border-radius: 18px; color: #ffffffb3;
+  background: radial-gradient(70% 160% at 0% 0%, #14b8a633 0%, transparent 70%), #0c1716;
+  border: 1px solid #ffffff14;
+}
+.note.offer::before {
+  content: "🎁"; position: absolute; left: 20px; top: 50%; transform: translateY(-50%);
+  width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; font-size: 20px;
+  background: #14b8a626; border: 1px solid #14b8a640;
+}
+.note.offer strong { color: #fff; }
