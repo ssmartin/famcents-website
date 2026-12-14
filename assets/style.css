@@ -334,3 +334,31 @@ dialog.lightbox img { max-width: 92vw; max-height: 92vh; width: auto; height: au
 .page .support-panel .contact p { color: #ffffffcc !important; }
 .page .support-panel .contact p:last-child { color: #ffffff8c !important; }
 .page .support-panel a { color: #5eead4; }
+
+/* Light sections in the new theme without a full dark background (14 December 2026): a soft teal glow behind the
+   heading, a short teal bar above it, numbered teal steps, the phones on a small dark teal stage, cards with a faint
+   teal corner. */
+#together, #features, #screenshots, #pro { position: relative; isolation: isolate; }
+#together::before, #features::before, #screenshots::before, #pro::before {
+  content: ""; position: absolute; z-index: -1; pointer-events: none; left: 0; right: 0; top: 0; height: 320px;
+  background: radial-gradient(40% 70% at 20% 20%, #14b8a61c 0%, transparent 70%);
+}
+#together h2::before, #features h2::before, #screenshots h2::before, #pro h2::before {
+  content: ""; display: block; width: 44px; height: 4px; border-radius: 2px; margin-bottom: 14px; background: var(--teal-grad);
+}
+#screenshots .center h2::before, .center h2::before { margin-left: auto; margin-right: auto; }
+.steps { list-style: none; padding-left: 0; counter-reset: step; }
+.steps li { counter-increment: step; position: relative; padding-left: 44px; }
+.steps li::before {
+  content: counter(step); position: absolute; left: 0; top: 0; width: 30px; height: 30px; border-radius: 10px;
+  display: grid; place-items: center; font-weight: 800; font-size: 15px; color: var(--brand);
+  background: #14b8a61a; border: 1px solid #14b8a640;
+}
+.pair-shot {
+  padding: 28px 24px 20px; border-radius: 28px; border: 1px solid #ffffff14;
+  background: radial-gradient(70% 60% at 0% 0%, #14b8a633 0%, transparent 70%), radial-gradient(60% 60% at 100% 100%, #0f766e40 0%, transparent 70%), #0c1716;
+}
+.pair-shot figcaption { color: #fff; }
+.grid .card { background: radial-gradient(90% 70% at 0% 0%, #14b8a612 0%, transparent 60%), var(--card); }
+#together .split { grid-template-columns: 1fr 340px; }
+@media (max-width: 760px) { #together .split { grid-template-columns: 1fr; } }
