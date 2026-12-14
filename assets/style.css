@@ -1,4 +1,5 @@
 :root {
+  --panel-bg: #133532;
   --brand: #0f766e;
   --brand-soft: #ddf3ee;
   --gold: #f7c948;
@@ -172,7 +173,7 @@ section p.sub { color: var(--muted); margin: 0 0 28px; max-width: 680px; }
   background:
     radial-gradient(60% 80% at 0% 0%, #14b8a633 0%, transparent 70%),
     radial-gradient(50% 70% at 100% 100%, #0f766e40 0%, transparent 70%),
-    #0c1716;
+    var(--panel-bg);
   border: 1px solid #ffffff14;
 }
 .privacy-block .eyebrow {
@@ -277,7 +278,7 @@ dialog.lightbox img { max-width: 92vw; max-height: 92vh; width: auto; height: au
 /* Price offer banner: same look as the privacy section */
 .note.offer {
   position: relative; padding: 18px 20px 18px 76px; border-radius: 18px; color: #ffffffb3;
-  background: radial-gradient(70% 160% at 0% 0%, #14b8a633 0%, transparent 70%), #0c1716;
+  background: radial-gradient(70% 160% at 0% 0%, #14b8a633 0%, transparent 70%), var(--panel-bg);
   border: 1px solid #ffffff14;
 }
 .note.offer::before {
@@ -311,19 +312,19 @@ dialog.lightbox img { max-width: 92vw; max-height: 92vh; width: auto; height: au
 .hero p.langs, .hero p.langs a { color: #ffffff99; }
 .hero p.langs strong { color: #fff; }
 .hero p.stores-note { color: #fff; }
-.hero .pill { background: #14b8a61f; border: 1px solid #14b8a64d; color: #5eead4; }
+.hero .pill { background: #ffffff14; border: 1px solid #5eead44d; color: #fff; }
 .hero .hero-icon { box-shadow: 0 10px 40px #14b8a640; }
-.hero .store { background: #fff; color: #0c1716; transition: transform .15s; }
+.hero .store { background: #fff; color: #10201e; transition: transform .15s; }
 .hero .store:hover { transform: translateY(-1px); }
 
 /* "Have a question or a problem?" on the home page: the dark panel */
 .help-card {
   color: #fff; border-radius: 28px; border: 1px solid #ffffff14;
-  background: radial-gradient(60% 90% at 0% 0%, #14b8a633 0%, transparent 70%), radial-gradient(50% 80% at 100% 100%, #0f766e40 0%, transparent 70%), #0c1716;
+  background: radial-gradient(60% 90% at 0% 0%, #14b8a633 0%, transparent 70%), radial-gradient(50% 80% at 100% 100%, #0f766e40 0%, transparent 70%), var(--panel-bg);
 }
 .help-card h2 { color: #fff; }
 .help-card p.sub { color: #ffffffb3; }
-.help-card .button { background: #fff; color: #0c1716; }
+.help-card .button { background: #fff; color: #10201e; }
 
 /* Support page: the title, the store names and Contact in the dark panel */
 .page .support-panel { margin: 0 0 36px; }
@@ -356,7 +357,7 @@ dialog.lightbox img { max-width: 92vw; max-height: 92vh; width: auto; height: au
 }
 .pair-shot {
   padding: 28px 24px 20px; border-radius: 28px; border: 1px solid #ffffff14;
-  background: radial-gradient(70% 60% at 0% 0%, #14b8a633 0%, transparent 70%), radial-gradient(60% 60% at 100% 100%, #0f766e40 0%, transparent 70%), #0c1716;
+  background: radial-gradient(70% 60% at 0% 0%, #14b8a633 0%, transparent 70%), radial-gradient(60% 60% at 100% 100%, #0f766e40 0%, transparent 70%), var(--panel-bg);
 }
 .pair-shot figcaption { color: #fff; }
 .grid .card { background: radial-gradient(90% 70% at 0% 0%, #14b8a612 0%, transparent 60%), var(--card); }
