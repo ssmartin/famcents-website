@@ -363,3 +363,5 @@ dialog.lightbox img { max-width: 92vw; max-height: 92vh; width: auto; height: au
 .grid .card { background: radial-gradient(90% 70% at 0% 0%, #14b8a612 0%, transparent 60%), var(--card); }
 #together .split { grid-template-columns: 1fr 340px; }
 @media (max-width: 760px) { #together .split { grid-template-columns: 1fr; } }
+/* The header and the privacy section keep the darker teal (14 December 2026); the other panels use --panel-bg. */
+.hero-panel, .privacy-block { --panel-bg: #0c1716; }
