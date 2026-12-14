@@ -286,3 +286,17 @@ dialog.lightbox img { max-width: 92vw; max-height: 92vh; width: auto; height: au
   background: #14b8a626; border: 1px solid #14b8a640;
 }
 .note.offer strong { color: #fff; }
+
+/* Light sections: the privacy section's teal tones instead of the flat teal */
+:root { --teal-grad: linear-gradient(90deg, #0f766e, #14b8a6); }
+@media (prefers-color-scheme: dark) { :root { --teal-grad: linear-gradient(90deg, #2dd4bf, #5eead4); } }
+.icon { background: #14b8a61a; border: 1px solid #14b8a640; }
+.card { transition: border-color .2s, box-shadow .2s; }
+.grid .card:hover { border-color: #14b8a666; box-shadow: 0 8px 28px #14b8a614; }
+.plan.pro {
+  border: 1px solid #14b8a680; box-shadow: 0 0 0 1px #14b8a626, 0 12px 40px #14b8a61a;
+  background: radial-gradient(80% 60% at 100% 0%, #14b8a614 0%, transparent 70%), var(--card);
+}
+.note:not(.offer) { background: #14b8a614; border: 1px solid #14b8a633; }
+.button { background: linear-gradient(135deg, #0f766e, #14b8a6); }
+.gallery-dot[aria-current="true"]::before { background: var(--teal-grad); }
