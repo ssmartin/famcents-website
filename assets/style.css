@@ -167,7 +167,7 @@ section p.sub { color: var(--muted); margin: 0 0 28px; max-width: 680px; }
 @media (max-width: 760px) { .split { grid-template-columns: 1fr; } }
 
 /* Privacy block */
-.privacy-block {
+.privacy-block, .panel {
   position: relative; overflow: hidden; color: #fff; border-radius: 28px; padding: 48px 32px;
   background:
     radial-gradient(60% 80% at 0% 0%, #14b8a633 0%, transparent 70%),
@@ -199,7 +199,7 @@ section p.sub { color: var(--muted); margin: 0 0 28px; max-width: 680px; }
   text-decoration: none; border: 1px solid #ffffff33; background: #ffffff0d;
 }
 .privacy-block .more a:hover { background: #ffffff1a; }
-@media (max-width: 600px) { .privacy-block { padding: 36px 20px; border-radius: 22px; } }
+@media (max-width: 600px) { .privacy-block, .panel { padding: 36px 20px; border-radius: 22px; } }
 
 /* Pro */
 .plans { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
@@ -286,3 +286,30 @@ dialog.lightbox img { max-width: 92vw; max-height: 92vh; width: auto; height: au
   background: #14b8a626; border: 1px solid #14b8a640;
 }
 .note.offer strong { color: #fff; }
+
+/* Header (hero) and Pro in the same dark panel as the privacy section */
+.hero { padding: 32px 0 32px; }
+.hero-panel { padding: 56px 32px; }
+.hero h1 { color: #fff; }
+.hero h1 span { color: #5eead4; }
+.hero p.lead { color: #ffffffb3; }
+.hero p.lead-note { color: #5eead4; }
+.hero p.langs, .hero p.langs a { color: #ffffff99; }
+.hero p.langs strong { color: #fff; }
+.hero p.stores-note { color: #fff; }
+.hero .pill { background: #14b8a61f; border: 1px solid #14b8a64d; color: #5eead4; }
+.hero .hero-icon { box-shadow: 0 10px 40px #14b8a640; }
+.hero .store { background: #fff; color: #0c1716; transition: transform .15s; }
+.hero .store:hover { transform: translateY(-1px); }
+
+.pro-panel h2 { color: #fff; }
+.pro-panel p.sub { color: #ffffffb3; }
+.pro-panel .card { background: #ffffff08; border: 1px solid #ffffff14; border-radius: 18px; color: #ffffffa6; }
+.pro-panel .card h3 { color: #fff; }
+.pro-panel .card strong { color: #fff; }
+.pro-panel .plan ul { color: #ffffffa6; }
+.pro-panel .plan.pro { border: 1px solid #5eead466; background: #14b8a614; box-shadow: 0 0 0 1px #5eead41f, 0 12px 40px #14b8a61f; }
+.pro-panel .price { color: #5eead4; }
+.pro-panel a { color: #5eead4; }
+.pro-panel .note.offer { background: #ffffff08; }
+.pro-panel .card p { color: #ffffffa6; }
