@@ -357,7 +357,8 @@ dialog.lightbox img { max-width: 92vw; max-height: 92vh; width: auto; height: au
 }
 .pair-shot {
   padding: 28px 24px 20px; border-radius: 28px; border: 1px solid #ffffff14;
-  background: radial-gradient(70% 60% at 0% 0%, #14b8a633 0%, transparent 70%), radial-gradient(60% 60% at 100% 100%, #0f766e40 0%, transparent 70%), var(--panel-bg);
+  /* The gallery images' grey-teal (15 December 2026). */
+  background: linear-gradient(160deg, #446660 0%, #344f4b 50%, #293f3c 100%);
 }
 .pair-shot figcaption { color: #fff; }
 .grid .card { background: radial-gradient(90% 70% at 0% 0%, #14b8a612 0%, transparent 60%), var(--card); }
