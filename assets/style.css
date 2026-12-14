@@ -365,3 +365,5 @@ dialog.lightbox img { max-width: 92vw; max-height: 92vh; width: auto; height: au
 @media (max-width: 760px) { #together .split { grid-template-columns: 1fr; } }
 /* The header and the privacy section keep the darker teal (14 December 2026); the other panels use --panel-bg. */
 .hero-panel, .privacy-block { --panel-bg: #0c1716; }
+/* The support page uses the home page's full width (14 December 2026); privacy and terms keep the narrower reading column. */
+.page article:has(.support-panel) { max-width: none; }
