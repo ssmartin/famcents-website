@@ -315,3 +315,22 @@ dialog.lightbox img { max-width: 92vw; max-height: 92vh; width: auto; height: au
 .hero .hero-icon { box-shadow: 0 10px 40px #14b8a640; }
 .hero .store { background: #fff; color: #0c1716; transition: transform .15s; }
 .hero .store:hover { transform: translateY(-1px); }
+
+/* "Have a question or a problem?" on the home page: the dark panel */
+.help-card {
+  color: #fff; border-radius: 28px; border: 1px solid #ffffff14;
+  background: radial-gradient(60% 90% at 0% 0%, #14b8a633 0%, transparent 70%), radial-gradient(50% 80% at 100% 100%, #0f766e40 0%, transparent 70%), #0c1716;
+}
+.help-card h2 { color: #fff; }
+.help-card p.sub { color: #ffffffb3; }
+.help-card .button { background: #fff; color: #0c1716; }
+
+/* Support page: the title, the store names and Contact in the dark panel */
+.page .support-panel { margin: 0 0 36px; }
+.page .support-panel h1 { color: #fff; }
+.page .support-panel .meta { color: #ffffffb3; }
+.page .support-panel .contact { background: #ffffff08; border: 1px solid #ffffff14; border-radius: 18px; margin: 20px 0 0; }
+.page .support-panel .contact strong { color: #fff; }
+.page .support-panel .contact p { color: #ffffffcc !important; }
+.page .support-panel .contact p:last-child { color: #ffffff8c !important; }
+.page .support-panel a { color: #5eead4; }
