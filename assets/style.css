@@ -167,13 +167,39 @@ section p.sub { color: var(--muted); margin: 0 0 28px; max-width: 680px; }
 @media (max-width: 760px) { .split { grid-template-columns: 1fr; } }
 
 /* Privacy block */
-.privacy-block { background: var(--brand); color: #fff; border-radius: 24px; padding: 40px 28px; }
+.privacy-block {
+  position: relative; overflow: hidden; color: #fff; border-radius: 28px; padding: 48px 32px;
+  background:
+    radial-gradient(60% 80% at 0% 0%, #14b8a633 0%, transparent 70%),
+    radial-gradient(50% 70% at 100% 100%, #0f766e40 0%, transparent 70%),
+    #0c1716;
+  border: 1px solid #ffffff14;
+}
+.privacy-block .eyebrow {
+  display: inline-flex; align-items: center; gap: 6px; margin: 0 0 14px; padding: 5px 12px; border-radius: 999px;
+  background: #14b8a61f; border: 1px solid #14b8a64d; color: #5eead4; font-size: 13px; font-weight: 700;
+  letter-spacing: 0.04em; text-transform: uppercase;
+}
 .privacy-block h2 { color: #fff; }
-.privacy-block p.sub { color: #ffffffd9; }
-.privacy-block ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
-.privacy-block li { background: #ffffff1f; border-radius: 12px; padding: 14px 16px; }
-.privacy-block li strong { display: block; }
-.privacy-block a { color: #fff; }
+.privacy-block p.sub { color: #ffffffb3; }
+.privacy-block ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.privacy-block li {
+  background: #ffffff08; border: 1px solid #ffffff14; border-radius: 18px; padding: 20px; color: #ffffffa6; font-size: 15px;
+  transition: border-color .2s, background .2s;
+}
+.privacy-block li:hover { background: #ffffff0d; border-color: #5eead44d; }
+.privacy-block li .p-icon {
+  width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; font-size: 20px; margin-bottom: 14px;
+  background: #14b8a626; border: 1px solid #14b8a640;
+}
+.privacy-block li strong { display: block; color: #fff; font-size: 17px; margin-bottom: 4px; }
+.privacy-block .more { margin: 24px 0 0; }
+.privacy-block .more a {
+  display: inline-flex; align-items: center; gap: 6px; padding: 10px 18px; border-radius: 999px; color: #fff; font-weight: 600;
+  text-decoration: none; border: 1px solid #ffffff33; background: #ffffff0d;
+}
+.privacy-block .more a:hover { background: #ffffff1a; }
+@media (max-width: 600px) { .privacy-block { padding: 36px 20px; border-radius: 22px; } }
 
 /* Pro */
 .plans { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
