@@ -231,7 +231,7 @@ details li { margin: 6px 0; color: var(--muted); }
 /* Support: the link button after each question (assets/faq.js); questions opened from a link clear the sticky header. */
 details[id], .page h2[id] { scroll-margin-top: 80px; }
 /* Support: two big parts (How to / Common problems), topics inside How to, and the buttons that jump to them. */
-.page h2[id] { font-size: 28px; margin: 44px 0 4px; padding-top: 16px; border-top: 2px solid var(--border); }
+.page h2[id] { font-size: clamp(28px, 4vw, 34px); font-weight: 800; letter-spacing: -0.02em; color: var(--brand); margin: 48px 0 4px; padding-top: 18px; border-top: 3px solid var(--brand); }
 .page h3 { font-size: 19px; margin: 26px 0 6px; }
 .support-jump { display: flex; flex-wrap: wrap; gap: 10px; margin: 8px 0 0; }
 .support-jump a { flex: 1 1 200px; padding: 14px 18px; border-radius: 12px; background: var(--brand-soft); color: var(--brand); font-weight: 700; text-align: center; text-decoration: none; }
