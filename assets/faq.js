@@ -1,6 +1,6 @@
 // Support page: every question (<details id="…">) has the same id in all languages, so a link like
-// getourcents.app/support/#goals opens that question, in any language. Each question gets a link button that copies
-// its address.
+// getourcents.app/support/#goals opens that question, in any language. Opening a question shows its link in the address
+// bar, and each question gets a link button that copies it.
 (function () {
   const TEXT = {
     en: ['Copy a link to this question', 'Link copied'],
@@ -44,6 +44,11 @@
       else show();
     });
     question.querySelector('summary').appendChild(link);
+    // Opening a question puts its link in the address bar (to copy or share from there); closing it takes it away.
+    question.addEventListener('toggle', () => {
+      if (question.open) history.replaceState(null, '', '#' + question.id);
+      else if (location.hash === '#' + question.id) history.replaceState(null, '', location.pathname);
+    });
   });
 
   openFromHash();
