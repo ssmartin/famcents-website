@@ -86,7 +86,11 @@
         </div>
         </div>
 
-        <h2>Sincronizarea în doi</h2>
+        <nav class="support-jump"><a href="#how-to">Cum folosești aplicația</a><a href="#common-problems">Probleme frecvente</a></nav>
+
+        <h2 id="how-to">Cum folosești aplicația</h2>
+
+        <h3>Sincronizarea în doi</h3>
         <details id="pairing">
           <summary>Cum configurez sincronizarea în doi?</summary>
           <p>Asociați telefoanele o singură dată, cu un cod din 6 cifre. Aveți nevoie amândoi de aplicație.</p>
@@ -126,25 +130,6 @@
           <summary>Funcționează sincronizarea între un iPhone și un telefon Android?</summary>
           <p>Da. Asocierea și sincronizarea funcționează între un iPhone și un telefon Android la fel ca între două
             iPhone-uri sau două telefoane Android: în aceeași rețea Wi-Fi cu o atingere, altfel cu un fișier.</p>
-        </details>
-        <details id="sync-cant-reach">
-          <summary>Sincronizarea nu ajunge la celălalt telefon</summary>
-          <p>Aplicația te întreabă atunci ce vrei să faci: „Încearcă din nou”, „Trimite un fișier” sau „Asociază din
-            nou”. Ca sincronizarea să găsească celălalt telefon, verifică:</p>
-          <ul>
-            <li><strong>Aplicația e deschisă pe ambele telefoane</strong>, pe ecran, nu doar în fundal.</li>
-            <li><strong>Ambele telefoane sunt în aceeași rețea Wi-Fi.</strong> Rețelele pentru oaspeți și unele rețele
-              de birou sau publice țin dispozitivele separate; atunci trimite un fișier.</li>
-            <li><strong>iPhone: accesul la rețeaua locală e permis.</strong> Aplicația întreabă prima dată; dacă ai
-              refuzat, activează OurCents în Configurări pe iPhone → Confidențialitate și securitate → Rețea
-              locală.</li>
-            <li><strong>Două iPhone-uri fără Wi-Fi:</strong> ține-le aproape, cu Wi-Fi și Bluetooth activate în
-              Centrul de control.</li>
-            <li><strong>Ambele telefoane au cea mai nouă versiune a aplicației.</strong> Telefoanele cu versiuni diferite
-              s-ar putea să nu se înțeleagă: actualizați-le pe amândouă.</li>
-            <li><strong>Celălalt telefon e unul nou sau a încheiat asocierea:</strong> alege „Asociază din nou” și
-              asociați-vă cu un cod, ca prima dată.</li>
-          </ul>
         </details>
         <details id="what-is-shared">
           <summary>Ce se sincronizează și ce rămâne pe fiecare telefon?</summary>
@@ -207,21 +192,6 @@
           <p>Fișierul este criptat: doar telefoanele voastre asociate îl pot citi. Dacă nu se deschide, vezi
             întrebarea următoare.</p>
         </details>
-        <details id="sync-file">
-          <summary>Un fișier de sincronizare nu se deschide</summary>
-          <ul>
-            <li><strong>„Tip de fișier neacceptat”</strong> (Android, Quick Share): deschide fișierul din „Descărcări”,
-              nu direct din Quick Share.</li>
-            <li><strong>Android întreabă ce aplicație să folosească</strong>: alege OurCents → „Numai o dată”.</li>
-            <li><strong>Nu se întâmplă nimic sau aplicația nu-l poate citi</strong> (unele aplicații de e-mail): salvează
-              fișierul pe telefon, apoi în aplicație mergi la Setări → Sincronizare în doi → „Deschide un fișier
-              primit” și alege-l.</li>
-            <li><strong>„Acesta e fișierul tău”</strong>: ai deschis fișierul pe care l-ai trimis tu. Deschide-l pe cel
-              primit de pe celălalt telefon.</li>
-            <li><strong>„Acest fișier vine de la o versiune mai veche a OurCents”</strong>: actualizați aplicația
-              pe celălalt telefon, apoi asociați telefoanele cu un cod.</li>
-          </ul>
-        </details>
         <details id="partner-pro">
           <summary>Primește și partenerul meu Pro?</summary>
           <p>Nu: Pro deblochează aplicația pe telefonul pe care a fost cumpărat (și pe celelalte telefoane ale tale cu același ID Apple sau cont Google). Telefonul partenerului rămâne pe varianta gratuită.</p>
@@ -229,23 +199,7 @@
           <p>Multor cupluri le ajunge un singur Pro. Dacă vreți amândoi funcțiile Pro, fiecare cumpără Pro cu propriul ID Apple sau cont Google.</p>
         </details>
 
-        <h2>Pro și achiziții</h2>
-        <details id="restore-pro">
-          <summary>Cum recuperez Pro pe un telefon nou sau după reinstalare?</summary>
-          <p>Deschide ecranul Pro (Setări → cardul Pro) și atinge „Restaurează achiziția”, conectat cu același ID Apple
-            sau cont Google cu care l-ai cumpărat.</p>
-        </details>
-        <details id="pro-price">
-          <summary>Cât costă Pro?</summary>
-          <p>Pro e o cumpărare unică, nu un abonament. Prețul în moneda țării tale îl stabilește App Store sau Google Play, iar ecranul Pro din aplicație îl afișează. Pro-ul cumpărat rămâne al tău, și pe un telefon nou („Restaurează achiziția”).</p>
-        </details>
-        <details id="refund">
-          <summary>Pot primi banii înapoi?</summary>
-          <p>Achizițiile sunt gestionate de Apple și Google, așa că rambursările se cer de la ei: pe iPhone la
-            reportaproblem.apple.com, pe Android din istoricul comenzilor din Google Play.</p>
-        </details>
-
-        <h2>Bugete și tranzacții recurente</h2>
+        <h3>Bugete și tranzacții recurente</h3>
         <details id="budgets">
           <summary>Cum funcționează bugetele și alertele de buget?</summary>
           <p>Deschide fila „Bugete” și atinge o categorie ca să-i setezi bugetul lunar. Bara arată cât s-a cheltuit din
@@ -269,7 +223,7 @@
             adaugă o singură dată.</p>
         </details>
 
-        <h2>Obiective de economisire</h2>
+        <h3>Obiective de economisire</h3>
         <details id="goals">
           <summary>Cum funcționează obiectivele?</summary>
           <p>Obiectivele (Pro) te ajută să strângi bani pentru ceva, de exemplu o vacanță sau o mașină. În fila „Bugete”
@@ -297,7 +251,7 @@
             atunci contul și banii lui rămân.</p>
         </details>
 
-        <h2>Widgetul de pe ecranul principal</h2>
+        <h3>Widgetul de pe ecranul principal</h3>
         <details id="widget">
           <summary>Cum adaug widgetul OurCents?</summary>
           <p>Cu widgetul adaugi o cheltuială cu o atingere – sau atingi „Spune” și doar o spui. Nu arată sume, iar blocarea aplicației cere tot întâi deblocarea.</p>
@@ -307,27 +261,23 @@
           </ul>
         </details>
 
-        <h2>Mementouri</h2>
-        <details id="reminders">
-          <summary>Mementoul nu vine sau vine târziu</summary>
-          <p>Multe telefoane Android amână mementourile ca să economisească bateria. Aplicația te întreabă despre asta
-            când activezi mementoul, iar Setări → Mementouri și alerte arată un sfat cu un link către pagina aplicației din setările telefonului
-            cât timp e nevoie. În Setările telefonului → Aplicații → OurCents:</p>
-          <ul>
-            <li><strong>Utilizarea bateriei pentru aplicații</strong>: alege „Fără restricții”. Pe unele telefoane, doar
-              „Permite folosirea în fundal” nu e de ajuns.</li>
-            <li><strong>Alarme și mementouri</strong>: permite-i aplicației OurCents, ca mementoul să vină exact la
-              minut, nu cu până la o oră întârziere. Nu se află pe pagina aplicației, ci în Setări → Aplicații → Acces
-              special aplicații → Alarme și mementouri. Aplicația îți cere asta când activezi mementoul.</li>
-            <li><strong>Notificări</strong>: verifică dacă notificările și categoria „Mementouri” sunt activate.</li>
-            <li><strong>Xiaomi, Huawei, Oppo, OnePlus, vivo și telefoane similare</strong>: activează și „Pornire
-              automată” pentru OurCents, dacă telefonul tău are această opțiune.</li>
-          </ul>
-          <p>Dacă aplicația a fost închisă de telefon, deschiderea ei o dată setează din nou mementoul.</p>
-          <p><strong>iPhone</strong>: Verifică Configurări → Notificări → OurCents și dacă un mod Concentrare era activ la ora respectivă.</p>
+        <h3>Pro și achiziții</h3>
+        <details id="restore-pro">
+          <summary>Cum recuperez Pro pe un telefon nou sau după reinstalare?</summary>
+          <p>Deschide ecranul Pro (Setări → cardul Pro) și atinge „Restaurează achiziția”, conectat cu același ID Apple
+            sau cont Google cu care l-ai cumpărat.</p>
+        </details>
+        <details id="pro-price">
+          <summary>Cât costă Pro?</summary>
+          <p>Pro e o cumpărare unică, nu un abonament. Prețul în moneda țării tale îl stabilește App Store sau Google Play, iar ecranul Pro din aplicație îl afișează. Pro-ul cumpărat rămâne al tău, și pe un telefon nou („Restaurează achiziția”).</p>
+        </details>
+        <details id="refund">
+          <summary>Pot primi banii înapoi?</summary>
+          <p>Achizițiile sunt gestionate de Apple și Google, așa că rambursările se cer de la ei: pe iPhone la
+            reportaproblem.apple.com, pe Android din istoricul comenzilor din Google Play.</p>
         </details>
 
-        <h2>Datele tale</h2>
+        <h3>Datele tale</h3>
         <details id="new-phone">
           <summary>Cum îmi mut datele pe un telefon nou?</summary>
           <p>De obicei nu trebuie să faci nimic. Aplicația își păstrează datele pe telefon, iar ele fac parte din backupul
@@ -350,7 +300,59 @@
           <p>Setări → Date → „Șterge toate datele” sau dezinstalează aplicația. Aplicația nu păstrează nimic pe vreun server. Backupul telefonului (Google sau iCloud) poate păstra o copie mai veche până la următoarea actualizare, iar o reinstalare a aplicației poate aduce înapoi acea copie. Copiile de rezervă, exporturile și fișierele de sincronizare pe care le-ai salvat sau trimis chiar tu rămân acolo unde le-ai pus.</p>
         </details>
 
-        <h2>Introducere vocală și ajutor</h2>
+        <h2 id="common-problems">Probleme frecvente</h2>
+        <details id="sync-cant-reach">
+          <summary>Sincronizarea nu ajunge la celălalt telefon</summary>
+          <p>Aplicația te întreabă atunci ce vrei să faci: „Încearcă din nou”, „Trimite un fișier” sau „Asociază din
+            nou”. Ca sincronizarea să găsească celălalt telefon, verifică:</p>
+          <ul>
+            <li><strong>Aplicația e deschisă pe ambele telefoane</strong>, pe ecran, nu doar în fundal.</li>
+            <li><strong>Ambele telefoane sunt în aceeași rețea Wi-Fi.</strong> Rețelele pentru oaspeți și unele rețele
+              de birou sau publice țin dispozitivele separate; atunci trimite un fișier.</li>
+            <li><strong>iPhone: accesul la rețeaua locală e permis.</strong> Aplicația întreabă prima dată; dacă ai
+              refuzat, activează OurCents în Configurări pe iPhone → Confidențialitate și securitate → Rețea
+              locală.</li>
+            <li><strong>Două iPhone-uri fără Wi-Fi:</strong> ține-le aproape, cu Wi-Fi și Bluetooth activate în
+              Centrul de control.</li>
+            <li><strong>Ambele telefoane au cea mai nouă versiune a aplicației.</strong> Telefoanele cu versiuni diferite
+              s-ar putea să nu se înțeleagă: actualizați-le pe amândouă.</li>
+            <li><strong>Celălalt telefon e unul nou sau a încheiat asocierea:</strong> alege „Asociază din nou” și
+              asociați-vă cu un cod, ca prima dată.</li>
+          </ul>
+        </details>
+        <details id="sync-file">
+          <summary>Un fișier de sincronizare nu se deschide</summary>
+          <ul>
+            <li><strong>„Tip de fișier neacceptat”</strong> (Android, Quick Share): deschide fișierul din „Descărcări”,
+              nu direct din Quick Share.</li>
+            <li><strong>Android întreabă ce aplicație să folosească</strong>: alege OurCents → „Numai o dată”.</li>
+            <li><strong>Nu se întâmplă nimic sau aplicația nu-l poate citi</strong> (unele aplicații de e-mail): salvează
+              fișierul pe telefon, apoi în aplicație mergi la Setări → Sincronizare în doi → „Deschide un fișier
+              primit” și alege-l.</li>
+            <li><strong>„Acesta e fișierul tău”</strong>: ai deschis fișierul pe care l-ai trimis tu. Deschide-l pe cel
+              primit de pe celălalt telefon.</li>
+            <li><strong>„Acest fișier vine de la o versiune mai veche a OurCents”</strong>: actualizați aplicația
+              pe celălalt telefon, apoi asociați telefoanele cu un cod.</li>
+          </ul>
+        </details>
+        <details id="reminders">
+          <summary>Mementoul nu vine sau vine târziu</summary>
+          <p>Multe telefoane Android amână mementourile ca să economisească bateria. Aplicația te întreabă despre asta
+            când activezi mementoul, iar Setări → Mementouri și alerte arată un sfat cu un link către pagina aplicației din setările telefonului
+            cât timp e nevoie. În Setările telefonului → Aplicații → OurCents:</p>
+          <ul>
+            <li><strong>Utilizarea bateriei pentru aplicații</strong>: alege „Fără restricții”. Pe unele telefoane, doar
+              „Permite folosirea în fundal” nu e de ajuns.</li>
+            <li><strong>Alarme și mementouri</strong>: permite-i aplicației OurCents, ca mementoul să vină exact la
+              minut, nu cu până la o oră întârziere. Nu se află pe pagina aplicației, ci în Setări → Aplicații → Acces
+              special aplicații → Alarme și mementouri. Aplicația îți cere asta când activezi mementoul.</li>
+            <li><strong>Notificări</strong>: verifică dacă notificările și categoria „Mementouri” sunt activate.</li>
+            <li><strong>Xiaomi, Huawei, Oppo, OnePlus, vivo și telefoane similare</strong>: activează și „Pornire
+              automată” pentru OurCents, dacă telefonul tău are această opțiune.</li>
+          </ul>
+          <p>Dacă aplicația a fost închisă de telefon, deschiderea ei o dată setează din nou mementoul.</p>
+          <p><strong>iPhone</strong>: Verifică Configurări → Notificări → OurCents și dacă un mod Concentrare era activ la ora respectivă.</p>
+        </details>
         <details id="voice">
           <summary>Introducerea vocală nu mă înțelege</summary>
           <p>Spune întâi suma, apoi categoria, apoi o notă, de exemplu „45 alimente supermarket”. Verifică în Setările

@@ -86,7 +86,11 @@
         </div>
         </div>
 
-        <h2>Condividere con il tuo partner</h2>
+        <nav class="support-jump"><a href="#how-to">Come fare</a><a href="#common-problems">Problemi comuni</a></nav>
+
+        <h2 id="how-to">Come fare</h2>
+
+        <h3>Condividere con il tuo partner</h3>
         <details id="pairing">
           <summary>Come configuro la sincronizzazione con il mio partner?</summary>
           <p>Associate i telefoni una volta sola, con un codice di 6 cifre. Serve l’app su entrambi i telefoni.</p>
@@ -126,26 +130,6 @@
           <summary>La sincronizzazione funziona tra un iPhone e un telefono Android?</summary>
           <p>Sì. L’associazione e la sincronizzazione funzionano tra un iPhone e un telefono Android esattamente come
             tra due iPhone o due telefoni Android: sulla stessa rete Wi-Fi con un tocco, altrimenti con un file.</p>
-        </details>
-        <details id="sync-cant-reach">
-          <summary>Sincronizza non raggiunge il telefono del mio partner</summary>
-          <p>In questo caso l’app ti chiede cosa fare: “Riprova”, “Invia un file” o “Associa di nuovo”. Perché la
-            sincronizzazione trovi l’altro telefono, controlla che:</p>
-          <ul>
-            <li><strong>L’app sia aperta su entrambi i telefoni</strong>, sullo schermo, non solo in
-              background.</li>
-            <li><strong>Entrambi i telefoni siano sulla stessa rete Wi-Fi.</strong> Le reti ospiti e alcune reti Wi-Fi
-              di uffici o luoghi pubblici tengono separati i dispositivi; in quel caso invia un file.</li>
-            <li><strong>Su iPhone, l’accesso alla rete locale sia consentito.</strong> L’app lo chiede la prima
-              volta; se hai risposto di no, attiva OurCents in Impostazioni dell’iPhone → Privacy e sicurezza → Rete
-              locale.</li>
-            <li><strong>Due iPhone senza Wi-Fi:</strong> tienili vicini, con Wi-Fi e Bluetooth attivi nel Centro di
-              Controllo.</li>
-            <li><strong>Entrambi i telefoni abbiano l’ultima versione dell’app.</strong> Telefoni con versioni
-              diverse potrebbero non capire i file l’uno dell’altro: aggiornateli entrambi.</li>
-            <li><strong>Se il tuo partner ha un nuovo telefono o ha terminato l’associazione:</strong> scegli “Associa
-              di nuovo” e associate i telefoni con un codice, come la prima volta.</li>
-          </ul>
         </details>
         <details id="what-is-shared">
           <summary>Cosa viene condiviso e cosa resta su ciascun telefono?</summary>
@@ -210,21 +194,6 @@
           <p>Il file è crittografato: solo i vostri telefoni associati possono leggerlo. Se non si apre, vedi la
             domanda successiva.</p>
         </details>
-        <details id="sync-file">
-          <summary>Un file di sincronizzazione non si apre</summary>
-          <ul>
-            <li><strong>“Tipo di file non supportato”</strong> (Android, Quick Share): apri il file da “Download”
-              invece che direttamente da Quick Share.</li>
-            <li><strong>Android chiede con quale app aprirlo</strong>: scegli OurCents → “Solo una volta”.</li>
-            <li><strong>Non succede niente, o l’app non riesce a leggerlo</strong> (alcune app di posta): salva il file
-              sul telefono, poi nell’app vai su Impostazioni → Sincronizzazione con il partner → “Apri un file
-              ricevuto” e sceglilo.</li>
-            <li><strong>“Questo è il tuo file”</strong>: hai aperto il file che hai inviato tu. Apri quello che ti ha
-              mandato il tuo partner.</li>
-            <li><strong>“Questo file viene da una versione precedente di OurCents”</strong>: chiedi al tuo partner di
-              aggiornare l’app, poi associate i telefoni con un codice.</li>
-          </ul>
-        </details>
         <details id="partner-pro">
           <summary>Anche il mio partner riceve Pro?</summary>
           <p>No: Pro sblocca l’app sul telefono su cui viene acquistato (e sugli altri tuoi telefoni con lo stesso ID Apple o account Google). Il telefono del tuo partner resta alla versione gratuita.</p>
@@ -232,23 +201,7 @@
           <p>A molte coppie basta un Pro. Se volete entrambi le funzioni Pro, ognuno acquista Pro con il proprio ID Apple o account Google.</p>
         </details>
 
-        <h2>Pro e acquisti</h2>
-        <details id="restore-pro">
-          <summary>Come recupero Pro su un nuovo telefono o dopo aver reinstallato l’app?</summary>
-          <p>Apri la schermata di Pro (Impostazioni → la scheda Pro) e tocca “Ripristina acquisto”, con lo stesso ID
-            Apple o account Google con cui l’hai acquistato.</p>
-        </details>
-        <details id="pro-price">
-          <summary>Quanto costa Pro?</summary>
-          <p>Pro è un acquisto unico, non un abbonamento. L’App Store o Google Play fissano il prezzo nella valuta del tuo Paese, e la schermata di Pro nell’app lo mostra. Il Pro che hai acquistato resta tuo, anche su un nuovo telefono (“Ripristina acquisto”).</p>
-        </details>
-        <details id="refund">
-          <summary>Posso avere un rimborso?</summary>
-          <p>Gli acquisti sono gestiti da Apple e Google, quindi il rimborso si chiede a loro: su iPhone su
-            reportaproblem.apple.com, su Android dalla cronologia ordini di Google Play.</p>
-        </details>
-
-        <h2>Budget e movimenti ricorrenti</h2>
+        <h3>Budget e movimenti ricorrenti</h3>
         <details id="budgets">
           <summary>Come funzionano i budget e gli avvisi budget?</summary>
           <p>Apri la scheda Budget e tocca una categoria per impostarne il budget mensile. La barra mostra quanto ne
@@ -272,7 +225,7 @@
             ricorrenti e ciascuno viene aggiunto una sola volta.</p>
         </details>
 
-        <h2>Obiettivi di risparmio</h2>
+        <h3>Obiettivi di risparmio</h3>
         <details id="goals">
           <summary>Come funzionano gli obiettivi?</summary>
           <p>Gli obiettivi (Pro) ti aiutano a risparmiare per qualcosa, come una vacanza o un’auto. Nella scheda Budget
@@ -299,7 +252,7 @@
             Anche così il conto e i suoi soldi restano.</p>
         </details>
 
-        <h2>Widget della schermata Home</h2>
+        <h3>Widget della schermata Home</h3>
         <details id="widget">
           <summary>Come aggiungo il widget di OurCents?</summary>
           <p>Con il widget aggiungi una spesa con un tocco – oppure tocca “Dillo” e dilla semplicemente. Non mostra importi, e il blocco dell’app chiede comunque prima.</p>
@@ -309,28 +262,23 @@
           </ul>
         </details>
 
-        <h2>Promemoria</h2>
-        <details id="reminders">
-          <summary>Il promemoria non arriva, o arriva in ritardo</summary>
-          <p>Molti telefoni Android trattengono i promemoria per risparmiare batteria. L’app te lo chiede quando
-            attivi il promemoria, e Impostazioni → Promemoria e avvisi mostra un suggerimento con un link alla
-            pagina dell’app nelle impostazioni del telefono finché serve. Nelle Impostazioni del telefono → App → OurCents:</p>
-          <ul>
-            <li><strong>Utilizzo della batteria dell’app</strong>: scegli “Senza restrizioni” (su alcuni telefoni
-              “Nessuna restrizione”). Su alcuni telefoni non basta “Consenti utilizzo in background”.</li>
-            <li><strong>Sveglie e promemoria</strong>: consentilo a OurCents, così il promemoria arriva puntuale invece
-              che fino a un’ora dopo. Questa voce non è nella pagina dell’app, ma in Impostazioni → App → Accesso
-              speciale per le app → Sveglie e promemoria. L’app te lo chiede quando attivi il promemoria.</li>
-            <li><strong>Notifiche</strong>: controlla che le notifiche e la categoria “Promemoria” siano attive.</li>
-            <li><strong>Telefoni Xiaomi, Huawei, Oppo, OnePlus, vivo e simili</strong>: attiva anche l’avvio
-              automatico (Autostart) per OurCents, se il tuo telefono lo prevede.</li>
-          </ul>
-          <p>Se il telefono ha chiuso l’app, basta aprirla una volta per reimpostare il promemoria.</p>
-          <p><strong>iPhone</strong>: Controlla Impostazioni → Notifiche → OurCents, e se a quell’ora era attiva una modalità Full
-            immersion.</p>
+        <h3>Pro e acquisti</h3>
+        <details id="restore-pro">
+          <summary>Come recupero Pro su un nuovo telefono o dopo aver reinstallato l’app?</summary>
+          <p>Apri la schermata di Pro (Impostazioni → la scheda Pro) e tocca “Ripristina acquisto”, con lo stesso ID
+            Apple o account Google con cui l’hai acquistato.</p>
+        </details>
+        <details id="pro-price">
+          <summary>Quanto costa Pro?</summary>
+          <p>Pro è un acquisto unico, non un abbonamento. L’App Store o Google Play fissano il prezzo nella valuta del tuo Paese, e la schermata di Pro nell’app lo mostra. Il Pro che hai acquistato resta tuo, anche su un nuovo telefono (“Ripristina acquisto”).</p>
+        </details>
+        <details id="refund">
+          <summary>Posso avere un rimborso?</summary>
+          <p>Gli acquisti sono gestiti da Apple e Google, quindi il rimborso si chiede a loro: su iPhone su
+            reportaproblem.apple.com, su Android dalla cronologia ordini di Google Play.</p>
         </details>
 
-        <h2>I tuoi dati</h2>
+        <h3>I tuoi dati</h3>
         <details id="new-phone">
           <summary>Come trasferisco i miei dati su un nuovo telefono?</summary>
           <p>Di solito non devi fare niente. L’app tiene i dati sul tuo telefono, e fanno parte del backup del
@@ -352,7 +300,61 @@
           <p>Impostazioni → Dati → “Cancella tutti i dati”, oppure disinstalla l’app. L’app non conserva niente su nessun server. Il backup del telefono (Google o iCloud) potrebbe contenere ancora una copia precedente fino al suo prossimo aggiornamento, e reinstallando l’app quella copia può tornare. I file di backup, le esportazioni e i file di sincronizzazione che hai salvato o inviato tu restano dove li hai messi.</p>
         </details>
 
-        <h2>Voce e aiuto</h2>
+        <h2 id="common-problems">Problemi comuni</h2>
+        <details id="sync-cant-reach">
+          <summary>Sincronizza non raggiunge il telefono del mio partner</summary>
+          <p>In questo caso l’app ti chiede cosa fare: “Riprova”, “Invia un file” o “Associa di nuovo”. Perché la
+            sincronizzazione trovi l’altro telefono, controlla che:</p>
+          <ul>
+            <li><strong>L’app sia aperta su entrambi i telefoni</strong>, sullo schermo, non solo in
+              background.</li>
+            <li><strong>Entrambi i telefoni siano sulla stessa rete Wi-Fi.</strong> Le reti ospiti e alcune reti Wi-Fi
+              di uffici o luoghi pubblici tengono separati i dispositivi; in quel caso invia un file.</li>
+            <li><strong>Su iPhone, l’accesso alla rete locale sia consentito.</strong> L’app lo chiede la prima
+              volta; se hai risposto di no, attiva OurCents in Impostazioni dell’iPhone → Privacy e sicurezza → Rete
+              locale.</li>
+            <li><strong>Due iPhone senza Wi-Fi:</strong> tienili vicini, con Wi-Fi e Bluetooth attivi nel Centro di
+              Controllo.</li>
+            <li><strong>Entrambi i telefoni abbiano l’ultima versione dell’app.</strong> Telefoni con versioni
+              diverse potrebbero non capire i file l’uno dell’altro: aggiornateli entrambi.</li>
+            <li><strong>Se il tuo partner ha un nuovo telefono o ha terminato l’associazione:</strong> scegli “Associa
+              di nuovo” e associate i telefoni con un codice, come la prima volta.</li>
+          </ul>
+        </details>
+        <details id="sync-file">
+          <summary>Un file di sincronizzazione non si apre</summary>
+          <ul>
+            <li><strong>“Tipo di file non supportato”</strong> (Android, Quick Share): apri il file da “Download”
+              invece che direttamente da Quick Share.</li>
+            <li><strong>Android chiede con quale app aprirlo</strong>: scegli OurCents → “Solo una volta”.</li>
+            <li><strong>Non succede niente, o l’app non riesce a leggerlo</strong> (alcune app di posta): salva il file
+              sul telefono, poi nell’app vai su Impostazioni → Sincronizzazione con il partner → “Apri un file
+              ricevuto” e sceglilo.</li>
+            <li><strong>“Questo è il tuo file”</strong>: hai aperto il file che hai inviato tu. Apri quello che ti ha
+              mandato il tuo partner.</li>
+            <li><strong>“Questo file viene da una versione precedente di OurCents”</strong>: chiedi al tuo partner di
+              aggiornare l’app, poi associate i telefoni con un codice.</li>
+          </ul>
+        </details>
+        <details id="reminders">
+          <summary>Il promemoria non arriva, o arriva in ritardo</summary>
+          <p>Molti telefoni Android trattengono i promemoria per risparmiare batteria. L’app te lo chiede quando
+            attivi il promemoria, e Impostazioni → Promemoria e avvisi mostra un suggerimento con un link alla
+            pagina dell’app nelle impostazioni del telefono finché serve. Nelle Impostazioni del telefono → App → OurCents:</p>
+          <ul>
+            <li><strong>Utilizzo della batteria dell’app</strong>: scegli “Senza restrizioni” (su alcuni telefoni
+              “Nessuna restrizione”). Su alcuni telefoni non basta “Consenti utilizzo in background”.</li>
+            <li><strong>Sveglie e promemoria</strong>: consentilo a OurCents, così il promemoria arriva puntuale invece
+              che fino a un’ora dopo. Questa voce non è nella pagina dell’app, ma in Impostazioni → App → Accesso
+              speciale per le app → Sveglie e promemoria. L’app te lo chiede quando attivi il promemoria.</li>
+            <li><strong>Notifiche</strong>: controlla che le notifiche e la categoria “Promemoria” siano attive.</li>
+            <li><strong>Telefoni Xiaomi, Huawei, Oppo, OnePlus, vivo e simili</strong>: attiva anche l’avvio
+              automatico (Autostart) per OurCents, se il tuo telefono lo prevede.</li>
+          </ul>
+          <p>Se il telefono ha chiuso l’app, basta aprirla una volta per reimpostare il promemoria.</p>
+          <p><strong>iPhone</strong>: Controlla Impostazioni → Notifiche → OurCents, e se a quell’ora era attiva una modalità Full
+            immersion.</p>
+        </details>
         <details id="voice">
           <summary>L’inserimento vocale non mi capisce</summary>
           <p>Di’ prima l’importo, poi la categoria e infine una nota, per esempio “45 alimentari supermercato”.

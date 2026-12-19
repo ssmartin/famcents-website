@@ -87,7 +87,11 @@
         </div>
         </div>
 
-        <h2>Közös használat a pároddal</h2>
+        <nav class="support-jump"><a href="#how-to">Hogyan működik</a><a href="#common-problems">Gyakori problémák</a></nav>
+
+        <h2 id="how-to">Hogyan működik</h2>
+
+        <h3>Közös használat a pároddal</h3>
         <details id="pairing">
           <summary>Hogyan állítom be a szinkronizálást a párommal?</summary>
           <p>A telefonokat egyszer kell párosítani, egy 6 jegyű kóddal. Mindkettőtöknek telepítenie kell az alkalmazást.</p>
@@ -128,25 +132,6 @@
           <summary>Működik a szinkronizálás egy iPhone és egy androidos telefon között?</summary>
           <p>Igen. A párosítás és a szinkronizálás egy iPhone és egy androidos telefon között ugyanúgy működik, mint két
             iPhone vagy két androidos telefon között: ugyanazon a Wi-Fi-n egy koppintással, máskülönben fájllal.</p>
-        </details>
-        <details id="sync-cant-reach">
-          <summary>A szinkronizálás nem éri el a párom telefonját</summary>
-          <p>Ilyenkor az alkalmazás megkérdezi, mit tegyen: „Újra”, „Fájl küldése” vagy „Újrapárosítás”. Ahhoz, hogy a
-            szinkronizálás megtalálja a másik telefont, ellenőrizd a következőket:</p>
-          <ul>
-            <li><strong>Az alkalmazás mindkét telefonon nyitva van</strong>, a képernyőn, nem csak a háttérben fut.</li>
-            <li><strong>Mindkét telefon ugyanazon a Wi-Fi-n van.</strong> A vendéghálózatok és egyes irodai vagy
-              nyilvános Wi-Fi-hálózatok elválasztják egymástól az eszközöket; ilyenkor küldj inkább fájlt.</li>
-            <li><strong>iPhone: a helyi hálózat elérése engedélyezve van.</strong> Az alkalmazás az első alkalommal rákérdez;
-              ha nemet mondtál, kapcsold be az OurCentset az iPhone Beállítások → Adatvédelem és biztonság → Helyi
-              hálózat menüjében.</li>
-            <li><strong>Két iPhone Wi-Fi nélkül:</strong> tartsd őket egymás közelében, a Vezérlőközpontban bekapcsolt
-              Wi-Fi-vel és Bluetooth-szal.</li>
-            <li><strong>Mindkét telefonon az alkalmazás legújabb verziója van.</strong> A különböző verziót használó telefonok
-              nem mindig értik egymás fájljait: frissítsétek mindkettőt.</li>
-            <li><strong>A párodnak új telefonja van, vagy megszüntette a párosítást:</strong> válaszd az
-              „Újrapárosítás” lehetőséget, és párosítsatok kóddal, mint először.</li>
-          </ul>
         </details>
         <details id="what-is-shared">
           <summary>Mi közös, és mi marad az egyes telefonokon?</summary>
@@ -208,22 +193,6 @@
           <p>A fájl titkosított: csak a párosított telefonjaitok tudják olvasni. Ha nem nyílik meg, lásd a következő
             kérdést.</p>
         </details>
-        <details id="sync-file">
-          <summary>Egy szinkronizálási fájl nem nyílik meg</summary>
-          <ul>
-            <li><strong>„Nem támogatott fájltípus”</strong> (Android, Quick Share): a „Megnyitás” helyett koppints a
-              „Letöltések megtekintése” lehetőségre, majd a fájlra.</li>
-            <li><strong>Az Android megkérdezi, melyik alkalmazással nyissa meg</strong>: válaszd az OurCents → „Csak
-              most” lehetőséget.</li>
-            <li><strong>Semmi sem történik, vagy az alkalmazás nem tudja beolvasni</strong> (egyes levelezőalkalmazások):
-              mentsd a fájlt a telefonodra, majd az alkalmazásban nyisd meg a Beállítások → Szinkron a pároddal → „Kapott
-              fájl megnyitása” pontot, és válaszd ki.</li>
-            <li><strong>„Ez a saját fájlod”</strong>: azt a fájlt nyitottad meg, amelyet te küldtél. Azt nyisd meg,
-              amelyet a párod küldött neked.</li>
-            <li><strong>„Ez a fájl az OurCents egy régebbi verziójából származik”</strong>: kérd meg a párodat, hogy
-              frissítse az alkalmazást, majd párosítsátok a telefonokat kóddal.</li>
-          </ul>
-        </details>
         <details id="partner-pro">
           <summary>A párom is megkapja a Pro verziót?</summary>
           <p>Nem: a Pro azon a telefonon oldja fel az alkalmazást, amelyen megvásárolták (és a többi telefonodon ugyanazzal az Apple-azonosítóval vagy Google-fiókkal). A párod telefonja az ingyenes változatnál marad.</p>
@@ -231,23 +200,7 @@
           <p>Sok párnak egy Pro is elég. Ha mindketten szeretnétek a Pro funkciókat, mindketten a saját Apple-azonosítótokkal vagy Google-fiókotokkal vásároljátok meg.</p>
         </details>
 
-        <h2>Pro és vásárlások</h2>
-        <details id="restore-pro">
-          <summary>Hogyan kapom vissza a Pro verziót új telefonon vagy újratelepítés után?</summary>
-          <p>Nyisd meg a Pro képernyőt (Beállítások → a Pro kártya), és koppints a „Vásárlás visszaállítása” gombra,
-            ugyanazzal az Apple-azonosítóval vagy Google-fiókkal bejelentkezve, amellyel megvásároltad.</p>
-        </details>
-        <details id="pro-price">
-          <summary>Mennyibe kerül a Pro?</summary>
-          <p>A Pro egyszeri vásárlás, nem előfizetés. Az árat az országod pénznemében az App Store vagy a Google Play határozza meg, és az alkalmazás Pro képernyője mutatja. A megvásárolt Pro a tiéd marad, új telefonon is („Vásárlás visszaállítása”).</p>
-        </details>
-        <details id="refund">
-          <summary>Kérhetek visszatérítést?</summary>
-          <p>A vásárlásokat az Apple és a Google kezeli, ezért a visszatérítést tőlük kell kérni: iPhone-on a
-            reportaproblem.apple.com oldalon, Androidon a Google Play rendelési előzményeiben.</p>
-        </details>
-
-        <h2>Keretek és ismétlődő tranzakciók</h2>
+        <h3>Keretek és ismétlődő tranzakciók</h3>
         <details id="budgets">
           <summary>Hogyan működnek a keretek és a keretfigyelmeztetések?</summary>
           <p>Nyisd meg a Keretek lapot, és koppints egy kategóriára a havi keretének beállításához. A sáv mutatja,
@@ -273,7 +226,7 @@
             tranzakciókat ismeri, és mindegyik csak egyszer kerül be.</p>
         </details>
 
-        <h2>Megtakarítási célok</h2>
+        <h3>Megtakarítási célok</h3>
         <details id="goals">
           <summary>Hogyan működnek a célok?</summary>
           <p>A célok (Pro) segítenek félretenni valamire, például egy nyaralásra vagy egy autóra. A Keretek lapon válaszd
@@ -301,7 +254,7 @@
             pénze ekkor is megmarad.</p>
         </details>
 
-        <h2>Widget a kezdőképernyőn</h2>
+        <h3>Widget a kezdőképernyőn</h3>
         <details id="widget">
           <summary>Hogyan adom hozzá az OurCents widgetet?</summary>
           <p>A widgettel egy koppintással rögzíthetsz egy kiadást – vagy koppints a „Mondd” gombra, és csak mondd ki. Nem mutat összegeket, és az alkalmazászár ugyanúgy először kéri a feloldást.</p>
@@ -311,31 +264,23 @@
           </ul>
         </details>
 
-        <h2>Emlékeztetők</h2>
-        <details id="reminders">
-          <summary>Az emlékeztető nem jön meg, vagy késik</summary>
-          <p>Sok androidos telefon az akkumulátor kímélése érdekében visszatartja az emlékeztetőket. Az alkalmazás rákérdez
-            erre, amikor bekapcsolod az emlékeztetőt, és amíg szükséges, a Beállítások → Emlékeztetők és figyelmeztetések
-            pontban egy tipp is megjelenik, linkkel az alkalmazás oldalához a telefon beállításaiban. A telefonod Beállítások →
-            Alkalmazások → OurCents menüjében:</p>
-          <ul>
-            <li><strong>Akkumulátorhasználat</strong>: válaszd a „Korlátlan” lehetőséget (egyes telefonokon „Nincs
-              korlátozás”). Egyes telefonokon nem elég önmagában a háttérhasználat engedélyezése.</li>
-            <li><strong>Ébresztők és emlékeztetők</strong>: engedélyezd az OurCentsnek, hogy az emlékeztető percre
-              pontosan jöjjön, ne akár egy órával később. Ez nem az alkalmazás saját oldalán van, hanem a Beállítások →
-              Alkalmazások → Speciális alkalmazás-hozzáférés → Ébresztők és emlékeztetők menüben. Az alkalmazás kéri, amikor
-              bekapcsolod az emlékeztetőt.</li>
-            <li><strong>Értesítések</strong>: ellenőrizd, hogy az értesítések és az „Emlékeztetők” kategória be van-e
-              kapcsolva.</li>
-            <li><strong>Xiaomi, Huawei, Oppo, OnePlus, vivo és hasonló telefonok</strong>: kapcsold be az OurCents
-              automatikus indítását (Autostart) is, ha a telefonodon van ilyen.</li>
-          </ul>
-          <p>Ha a telefon bezárta az alkalmazást, egyetlen megnyitás újra beállítja az emlékeztetőt.</p>
-          <p><strong>iPhone</strong>: Ellenőrizd a Beállítások → Értesítések → OurCents pontot, és hogy abban az időpontban be volt-e kapcsolva
-            egy Fókusz mód.</p>
+        <h3>Pro és vásárlások</h3>
+        <details id="restore-pro">
+          <summary>Hogyan kapom vissza a Pro verziót új telefonon vagy újratelepítés után?</summary>
+          <p>Nyisd meg a Pro képernyőt (Beállítások → a Pro kártya), és koppints a „Vásárlás visszaállítása” gombra,
+            ugyanazzal az Apple-azonosítóval vagy Google-fiókkal bejelentkezve, amellyel megvásároltad.</p>
+        </details>
+        <details id="pro-price">
+          <summary>Mennyibe kerül a Pro?</summary>
+          <p>A Pro egyszeri vásárlás, nem előfizetés. Az árat az országod pénznemében az App Store vagy a Google Play határozza meg, és az alkalmazás Pro képernyője mutatja. A megvásárolt Pro a tiéd marad, új telefonon is („Vásárlás visszaállítása”).</p>
+        </details>
+        <details id="refund">
+          <summary>Kérhetek visszatérítést?</summary>
+          <p>A vásárlásokat az Apple és a Google kezeli, ezért a visszatérítést tőlük kell kérni: iPhone-on a
+            reportaproblem.apple.com oldalon, Androidon a Google Play rendelési előzményeiben.</p>
         </details>
 
-        <h2>Az adataid</h2>
+        <h3>Az adataid</h3>
         <details id="new-phone">
           <summary>Hogyan viszem át az adataimat egy új telefonra?</summary>
           <p>Általában semmit sem kell tenned. Az alkalmazás a telefonodon tárolja az adatait, és ezek a telefonod saját
@@ -358,7 +303,64 @@
           <p>Beállítások → Adatok → „Minden adat törlése”, vagy távolítsd el az alkalmazást. Az alkalmazás semmit sem tárol szerveren. A telefonod saját mentése (Google vagy iCloud) a következő frissítéséig még tartalmazhat egy korábbi másolatot, és az alkalmazás újratelepítésekor ez a másolat visszakerülhet. Az általad mentett vagy elküldött biztonsági mentések, exportok és szinkronfájlok ott maradnak, ahová tetted őket.</p>
         </details>
 
-        <h2>Hangalapú bevitel és segítség</h2>
+        <h2 id="common-problems">Gyakori problémák</h2>
+        <details id="sync-cant-reach">
+          <summary>A szinkronizálás nem éri el a párom telefonját</summary>
+          <p>Ilyenkor az alkalmazás megkérdezi, mit tegyen: „Újra”, „Fájl küldése” vagy „Újrapárosítás”. Ahhoz, hogy a
+            szinkronizálás megtalálja a másik telefont, ellenőrizd a következőket:</p>
+          <ul>
+            <li><strong>Az alkalmazás mindkét telefonon nyitva van</strong>, a képernyőn, nem csak a háttérben fut.</li>
+            <li><strong>Mindkét telefon ugyanazon a Wi-Fi-n van.</strong> A vendéghálózatok és egyes irodai vagy
+              nyilvános Wi-Fi-hálózatok elválasztják egymástól az eszközöket; ilyenkor küldj inkább fájlt.</li>
+            <li><strong>iPhone: a helyi hálózat elérése engedélyezve van.</strong> Az alkalmazás az első alkalommal rákérdez;
+              ha nemet mondtál, kapcsold be az OurCentset az iPhone Beállítások → Adatvédelem és biztonság → Helyi
+              hálózat menüjében.</li>
+            <li><strong>Két iPhone Wi-Fi nélkül:</strong> tartsd őket egymás közelében, a Vezérlőközpontban bekapcsolt
+              Wi-Fi-vel és Bluetooth-szal.</li>
+            <li><strong>Mindkét telefonon az alkalmazás legújabb verziója van.</strong> A különböző verziót használó telefonok
+              nem mindig értik egymás fájljait: frissítsétek mindkettőt.</li>
+            <li><strong>A párodnak új telefonja van, vagy megszüntette a párosítást:</strong> válaszd az
+              „Újrapárosítás” lehetőséget, és párosítsatok kóddal, mint először.</li>
+          </ul>
+        </details>
+        <details id="sync-file">
+          <summary>Egy szinkronizálási fájl nem nyílik meg</summary>
+          <ul>
+            <li><strong>„Nem támogatott fájltípus”</strong> (Android, Quick Share): a „Megnyitás” helyett koppints a
+              „Letöltések megtekintése” lehetőségre, majd a fájlra.</li>
+            <li><strong>Az Android megkérdezi, melyik alkalmazással nyissa meg</strong>: válaszd az OurCents → „Csak
+              most” lehetőséget.</li>
+            <li><strong>Semmi sem történik, vagy az alkalmazás nem tudja beolvasni</strong> (egyes levelezőalkalmazások):
+              mentsd a fájlt a telefonodra, majd az alkalmazásban nyisd meg a Beállítások → Szinkron a pároddal → „Kapott
+              fájl megnyitása” pontot, és válaszd ki.</li>
+            <li><strong>„Ez a saját fájlod”</strong>: azt a fájlt nyitottad meg, amelyet te küldtél. Azt nyisd meg,
+              amelyet a párod küldött neked.</li>
+            <li><strong>„Ez a fájl az OurCents egy régebbi verziójából származik”</strong>: kérd meg a párodat, hogy
+              frissítse az alkalmazást, majd párosítsátok a telefonokat kóddal.</li>
+          </ul>
+        </details>
+        <details id="reminders">
+          <summary>Az emlékeztető nem jön meg, vagy késik</summary>
+          <p>Sok androidos telefon az akkumulátor kímélése érdekében visszatartja az emlékeztetőket. Az alkalmazás rákérdez
+            erre, amikor bekapcsolod az emlékeztetőt, és amíg szükséges, a Beállítások → Emlékeztetők és figyelmeztetések
+            pontban egy tipp is megjelenik, linkkel az alkalmazás oldalához a telefon beállításaiban. A telefonod Beállítások →
+            Alkalmazások → OurCents menüjében:</p>
+          <ul>
+            <li><strong>Akkumulátorhasználat</strong>: válaszd a „Korlátlan” lehetőséget (egyes telefonokon „Nincs
+              korlátozás”). Egyes telefonokon nem elég önmagában a háttérhasználat engedélyezése.</li>
+            <li><strong>Ébresztők és emlékeztetők</strong>: engedélyezd az OurCentsnek, hogy az emlékeztető percre
+              pontosan jöjjön, ne akár egy órával később. Ez nem az alkalmazás saját oldalán van, hanem a Beállítások →
+              Alkalmazások → Speciális alkalmazás-hozzáférés → Ébresztők és emlékeztetők menüben. Az alkalmazás kéri, amikor
+              bekapcsolod az emlékeztetőt.</li>
+            <li><strong>Értesítések</strong>: ellenőrizd, hogy az értesítések és az „Emlékeztetők” kategória be van-e
+              kapcsolva.</li>
+            <li><strong>Xiaomi, Huawei, Oppo, OnePlus, vivo és hasonló telefonok</strong>: kapcsold be az OurCents
+              automatikus indítását (Autostart) is, ha a telefonodon van ilyen.</li>
+          </ul>
+          <p>Ha a telefon bezárta az alkalmazást, egyetlen megnyitás újra beállítja az emlékeztetőt.</p>
+          <p><strong>iPhone</strong>: Ellenőrizd a Beállítások → Értesítések → OurCents pontot, és hogy abban az időpontban be volt-e kapcsolva
+            egy Fókusz mód.</p>
+        </details>
         <details id="voice">
           <summary>A hangalapú bevitel nem ért meg</summary>
           <p>Először az összeget mondd, aztán a kategóriát, végül a megjegyzést, például: „4500 élelmiszer szupermarket”.

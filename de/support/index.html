@@ -86,7 +86,11 @@
         </div>
         </div>
 
-        <h2>Mit Partner teilen</h2>
+        <nav class="support-jump"><a href="#how-to">So geht’s</a><a href="#common-problems">Häufige Probleme</a></nav>
+
+        <h2 id="how-to">So geht’s</h2>
+
+        <h3>Mit Partner teilen</h3>
         <details id="pairing">
           <summary>Wie richte ich den Abgleich mit meinem Partner ein?</summary>
           <p>Ihr koppelt eure Handys einmal, mit einem 6-stelligen Code. Ihr braucht beide die App.</p>
@@ -126,26 +130,6 @@
           <summary>Funktioniert der Abgleich zwischen iPhone und Android?</summary>
           <p>Ja. Koppeln und Abgleichen funktionieren zwischen einem iPhone und einem Android-Handy genauso wie
             zwischen zwei iPhones oder zwei Android-Handys: im selben WLAN mit einem Tippen, sonst mit einer Datei.</p>
-        </details>
-        <details id="sync-cant-reach">
-          <summary>Der Abgleich erreicht das Handy meines Partners nicht</summary>
-          <p>Die App fragt dann, was du tun möchtest: „Noch einmal versuchen“, „Datei senden“ oder „Neu koppeln“.
-            Damit der Abgleich das andere Handy findet, prüfe:</p>
-          <ul>
-            <li><strong>Die App ist auf beiden Handys geöffnet</strong>, auf dem Bildschirm, nicht nur im
-              Hintergrund.</li>
-            <li><strong>Beide Handys sind im selben WLAN.</strong> Gastnetze und manche Büro- oder öffentlichen WLANs
-              halten Geräte voneinander getrennt; dann sende stattdessen eine Datei.</li>
-            <li><strong>iPhone: Zugriff auf das lokale Netzwerk ist erlaubt.</strong> Die App fragt beim ersten Mal;
-              hast du abgelehnt, schalte OurCents in den iPhone-Einstellungen → Datenschutz &amp; Sicherheit → Lokales
-              Netzwerk ein.</li>
-            <li><strong>Zwei iPhones ohne WLAN:</strong> Halte sie nahe beieinander, mit WLAN und Bluetooth im
-              Kontrollzentrum eingeschaltet.</li>
-            <li><strong>Beide Handys haben die neueste Version der App.</strong> Handys mit verschiedenen Versionen
-              verstehen sich womöglich nicht: Aktualisiert beide.</li>
-            <li><strong>Dein Partner hat ein neues Handy oder die Kopplung aufgehoben:</strong> Wähle „Neu koppeln“ und
-              koppelt mit einem Code, wie beim ersten Mal.</li>
-          </ul>
         </details>
         <details id="what-is-shared">
           <summary>Was wird geteilt, und was bleibt auf jedem Handy?</summary>
@@ -209,21 +193,6 @@
           <p>Die Datei ist verschlüsselt: Nur eure gekoppelten Handys können sie lesen. Wenn sie sich nicht öffnet,
             siehe die nächste Frage.</p>
         </details>
-        <details id="sync-file">
-          <summary>Eine Abgleichsdatei öffnet sich nicht</summary>
-          <ul>
-            <li><strong>„Nicht unterstützter Dateityp“</strong> (Android, Quick Share): Öffne die Datei über „Downloads“
-              statt direkt in Quick Share.</li>
-            <li><strong>Android fragt, mit welcher App</strong>: Wähle OurCents → „Nur diesmal“.</li>
-            <li><strong>Nichts passiert, oder die App kann sie nicht lesen</strong> (manche E-Mail-Apps): Speichere die
-              Datei auf deinem Handy, geh dann in der App zu Einstellungen → Partner-Abgleich → „Empfangene Datei
-              öffnen“ und wähle sie aus.</li>
-            <li><strong>„Das ist deine eigene Datei“</strong>: Du hast die Datei geöffnet, die du gesendet hast. Öffne
-              die, die dein Partner dir geschickt hat.</li>
-            <li><strong>„Diese Datei stammt aus einer älteren OurCents-Version“</strong>: Bitte deinen Partner, die App
-              zu aktualisieren, und koppelt eure Handys dann mit einem Code.</li>
-          </ul>
-        </details>
         <details id="partner-pro">
           <summary>Bekommt mein Partner Pro auch?</summary>
           <p>Nein: Pro schaltet die App auf dem Handy frei, auf dem es gekauft wurde (und auf deinen anderen Handys mit derselben Apple-ID bzw. demselben Google-Konto). Das Handy deines Partners bleibt bei der kostenlosen Version.</p>
@@ -231,23 +200,7 @@
           <p>Vielen Paaren reicht ein Pro. Wenn ihr beide die Pro-Funktionen wollt, kauft jeder Pro mit der eigenen Apple-ID bzw. dem eigenen Google-Konto.</p>
         </details>
 
-        <h2>Pro und Käufe</h2>
-        <details id="restore-pro">
-          <summary>Wie bekomme ich Pro auf einem neuen Handy oder nach einer Neuinstallation zurück?</summary>
-          <p>Öffne den Pro-Bildschirm (Einstellungen → die Pro-Karte) und tippe auf „Kauf wiederherstellen“, angemeldet
-            mit derselben Apple-ID bzw. demselben Google-Konto, mit dem du gekauft hast.</p>
-        </details>
-        <details id="pro-price">
-          <summary>Was kostet Pro?</summary>
-          <p>Pro ist ein einmaliger Kauf, kein Abo. Den Preis in der Währung deines Landes legen der App Store bzw. Google Play fest; der Pro-Bildschirm in der App zeigt ihn an. Gekauftes Pro bleibt deins, auch auf einem neuen Handy („Kauf wiederherstellen“).</p>
-        </details>
-        <details id="refund">
-          <summary>Kann ich mein Geld zurückbekommen?</summary>
-          <p>Käufe werden von Apple und Google abgewickelt, deshalb beantragst du Erstattungen bei ihnen: auf dem iPhone
-            unter reportaproblem.apple.com, auf Android über den Bestellverlauf von Google Play.</p>
-        </details>
-
-        <h2>Budgets und wiederkehrende Buchungen</h2>
+        <h3>Budgets und wiederkehrende Buchungen</h3>
         <details id="budgets">
           <summary>Wie funktionieren Budgets und Budget-Warnungen?</summary>
           <p>Öffne den Tab „Budgets“ und tippe auf eine Kategorie, um ihr monatliches Budget festzulegen. Der Balken
@@ -271,7 +224,7 @@
             nur einmal eingetragen.</p>
         </details>
 
-        <h2>Sparziele</h2>
+        <h3>Sparziele</h3>
         <details id="goals">
           <summary>Wie funktionieren Sparziele?</summary>
           <p>Sparziele (Pro) helfen dir, auf etwas zu sparen, etwa einen Urlaub oder ein Auto. Wähle im Tab „Budgets“
@@ -300,7 +253,7 @@
             Konto und sein Geld.</p>
         </details>
 
-        <h2>Widget auf dem Startbildschirm</h2>
+        <h3>Widget auf dem Startbildschirm</h3>
         <details id="widget">
           <summary>Wie füge ich das OurCents-Widget hinzu?</summary>
           <p>Mit dem Widget erfasst du eine Ausgabe mit einem Tipp – oder tippe auf „Sagen“ und sag sie einfach. Es zeigt keine Beträge, und die App-Sperre fragt trotzdem zuerst.</p>
@@ -310,30 +263,23 @@
           </ul>
         </details>
 
-        <h2>Erinnerungen</h2>
-        <details id="reminders">
-          <summary>Die Erinnerung kommt nicht oder zu spät</summary>
-          <p>Viele Android-Handys halten Erinnerungen zurück, um Akku zu sparen. Die App fragt danach, wenn du die
-            Erinnerung einschaltest, und unter Einstellungen → Erinnerungen &amp; Warnungen steht ein Tipp mit einem Link zur
-            Seite der App in den Handy-Einstellungen, solange es nötig ist. In den Einstellungen deines Handys → Apps →
-            OurCents:</p>
-          <ul>
-            <li><strong>Akkunutzung der App</strong>: Wähle „Uneingeschränkt“ (auf manchen Handys „Keine
-              Einschränkungen“). Auf manchen Handys reicht „Hintergrundnutzung zulassen“ allein nicht aus.</li>
-            <li><strong>Wecker und Erinnerungen</strong>: Erlaube es OurCents, damit die Erinnerung auf die Minute
-              genau kommt statt bis zu einer Stunde später. Das steht nicht auf der Seite der App, sondern unter
-              Einstellungen → Apps → Spezieller App-Zugriff → Wecker und Erinnerungen. Die App fragt danach, wenn du
-              die Erinnerung einschaltest.</li>
-            <li><strong>Benachrichtigungen</strong>: Achte darauf, dass Benachrichtigungen und die Kategorie
-              „Erinnerungen“ eingeschaltet sind.</li>
-            <li><strong>Xiaomi, Huawei, Oppo, OnePlus, vivo und ähnliche Handys</strong>: Schalte außerdem Autostart
-              für OurCents ein, falls dein Handy das hat.</li>
-          </ul>
-          <p>Wenn das Handy die App geschlossen hat, stellt einmaliges Öffnen die Erinnerung wieder ein.</p>
-          <p><strong>iPhone</strong>: Prüf Einstellungen → Mitteilungen → OurCents und ob zu der Zeit ein Fokus aktiv war.</p>
+        <h3>Pro und Käufe</h3>
+        <details id="restore-pro">
+          <summary>Wie bekomme ich Pro auf einem neuen Handy oder nach einer Neuinstallation zurück?</summary>
+          <p>Öffne den Pro-Bildschirm (Einstellungen → die Pro-Karte) und tippe auf „Kauf wiederherstellen“, angemeldet
+            mit derselben Apple-ID bzw. demselben Google-Konto, mit dem du gekauft hast.</p>
+        </details>
+        <details id="pro-price">
+          <summary>Was kostet Pro?</summary>
+          <p>Pro ist ein einmaliger Kauf, kein Abo. Den Preis in der Währung deines Landes legen der App Store bzw. Google Play fest; der Pro-Bildschirm in der App zeigt ihn an. Gekauftes Pro bleibt deins, auch auf einem neuen Handy („Kauf wiederherstellen“).</p>
+        </details>
+        <details id="refund">
+          <summary>Kann ich mein Geld zurückbekommen?</summary>
+          <p>Käufe werden von Apple und Google abgewickelt, deshalb beantragst du Erstattungen bei ihnen: auf dem iPhone
+            unter reportaproblem.apple.com, auf Android über den Bestellverlauf von Google Play.</p>
         </details>
 
-        <h2>Deine Daten</h2>
+        <h3>Deine Daten</h3>
         <details id="new-phone">
           <summary>Wie bringe ich meine Daten auf ein neues Handy?</summary>
           <p>Meist musst du gar nichts tun. Die App speichert ihre Daten auf deinem Handy, und sie sind Teil der
@@ -356,7 +302,63 @@
           <p>Einstellungen → Daten → „Alle Daten löschen“, oder deinstalliere die App. Die App speichert nichts auf einem Server. Die eigene Sicherung deines Handys (Google oder iCloud) kann noch eine ältere Kopie enthalten, bis sie das nächste Mal aktualisiert wird, und eine Neuinstallation der App kann diese Kopie zurückbringen. Sicherungs-, Export- und Abgleichsdateien, die du selbst gespeichert oder gesendet hast, bleiben, wo du sie abgelegt hast.</p>
         </details>
 
-        <h2>Spracheingabe und Hilfe</h2>
+        <h2 id="common-problems">Häufige Probleme</h2>
+        <details id="sync-cant-reach">
+          <summary>Der Abgleich erreicht das Handy meines Partners nicht</summary>
+          <p>Die App fragt dann, was du tun möchtest: „Noch einmal versuchen“, „Datei senden“ oder „Neu koppeln“.
+            Damit der Abgleich das andere Handy findet, prüfe:</p>
+          <ul>
+            <li><strong>Die App ist auf beiden Handys geöffnet</strong>, auf dem Bildschirm, nicht nur im
+              Hintergrund.</li>
+            <li><strong>Beide Handys sind im selben WLAN.</strong> Gastnetze und manche Büro- oder öffentlichen WLANs
+              halten Geräte voneinander getrennt; dann sende stattdessen eine Datei.</li>
+            <li><strong>iPhone: Zugriff auf das lokale Netzwerk ist erlaubt.</strong> Die App fragt beim ersten Mal;
+              hast du abgelehnt, schalte OurCents in den iPhone-Einstellungen → Datenschutz &amp; Sicherheit → Lokales
+              Netzwerk ein.</li>
+            <li><strong>Zwei iPhones ohne WLAN:</strong> Halte sie nahe beieinander, mit WLAN und Bluetooth im
+              Kontrollzentrum eingeschaltet.</li>
+            <li><strong>Beide Handys haben die neueste Version der App.</strong> Handys mit verschiedenen Versionen
+              verstehen sich womöglich nicht: Aktualisiert beide.</li>
+            <li><strong>Dein Partner hat ein neues Handy oder die Kopplung aufgehoben:</strong> Wähle „Neu koppeln“ und
+              koppelt mit einem Code, wie beim ersten Mal.</li>
+          </ul>
+        </details>
+        <details id="sync-file">
+          <summary>Eine Abgleichsdatei öffnet sich nicht</summary>
+          <ul>
+            <li><strong>„Nicht unterstützter Dateityp“</strong> (Android, Quick Share): Öffne die Datei über „Downloads“
+              statt direkt in Quick Share.</li>
+            <li><strong>Android fragt, mit welcher App</strong>: Wähle OurCents → „Nur diesmal“.</li>
+            <li><strong>Nichts passiert, oder die App kann sie nicht lesen</strong> (manche E-Mail-Apps): Speichere die
+              Datei auf deinem Handy, geh dann in der App zu Einstellungen → Partner-Abgleich → „Empfangene Datei
+              öffnen“ und wähle sie aus.</li>
+            <li><strong>„Das ist deine eigene Datei“</strong>: Du hast die Datei geöffnet, die du gesendet hast. Öffne
+              die, die dein Partner dir geschickt hat.</li>
+            <li><strong>„Diese Datei stammt aus einer älteren OurCents-Version“</strong>: Bitte deinen Partner, die App
+              zu aktualisieren, und koppelt eure Handys dann mit einem Code.</li>
+          </ul>
+        </details>
+        <details id="reminders">
+          <summary>Die Erinnerung kommt nicht oder zu spät</summary>
+          <p>Viele Android-Handys halten Erinnerungen zurück, um Akku zu sparen. Die App fragt danach, wenn du die
+            Erinnerung einschaltest, und unter Einstellungen → Erinnerungen &amp; Warnungen steht ein Tipp mit einem Link zur
+            Seite der App in den Handy-Einstellungen, solange es nötig ist. In den Einstellungen deines Handys → Apps →
+            OurCents:</p>
+          <ul>
+            <li><strong>Akkunutzung der App</strong>: Wähle „Uneingeschränkt“ (auf manchen Handys „Keine
+              Einschränkungen“). Auf manchen Handys reicht „Hintergrundnutzung zulassen“ allein nicht aus.</li>
+            <li><strong>Wecker und Erinnerungen</strong>: Erlaube es OurCents, damit die Erinnerung auf die Minute
+              genau kommt statt bis zu einer Stunde später. Das steht nicht auf der Seite der App, sondern unter
+              Einstellungen → Apps → Spezieller App-Zugriff → Wecker und Erinnerungen. Die App fragt danach, wenn du
+              die Erinnerung einschaltest.</li>
+            <li><strong>Benachrichtigungen</strong>: Achte darauf, dass Benachrichtigungen und die Kategorie
+              „Erinnerungen“ eingeschaltet sind.</li>
+            <li><strong>Xiaomi, Huawei, Oppo, OnePlus, vivo und ähnliche Handys</strong>: Schalte außerdem Autostart
+              für OurCents ein, falls dein Handy das hat.</li>
+          </ul>
+          <p>Wenn das Handy die App geschlossen hat, stellt einmaliges Öffnen die Erinnerung wieder ein.</p>
+          <p><strong>iPhone</strong>: Prüf Einstellungen → Mitteilungen → OurCents und ob zu der Zeit ein Fokus aktiv war.</p>
+        </details>
         <details id="voice">
           <summary>Die Spracheingabe versteht mich nicht</summary>
           <p>Sag zuerst den Betrag, dann die Kategorie, dann eine Notiz, zum Beispiel „45 Lebensmittel Supermarkt“.

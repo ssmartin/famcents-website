@@ -229,7 +229,13 @@ details p { margin: 10px 0 0; color: var(--muted); }
 details ol, details ul { margin: 10px 0 0; padding-left: 22px; color: var(--muted); }
 details li { margin: 6px 0; color: var(--muted); }
 /* Support: the link button after each question (assets/faq.js); questions opened from a link clear the sticky header. */
-details[id] { scroll-margin-top: 80px; }
+details[id], .page h2[id] { scroll-margin-top: 80px; }
+/* Support: two big parts (How to / Common problems), topics inside How to, and the buttons that jump to them. */
+.page h2[id] { font-size: 28px; margin: 44px 0 4px; padding-top: 16px; border-top: 2px solid var(--border); }
+.page h3 { font-size: 19px; margin: 26px 0 6px; }
+.support-jump { display: flex; flex-wrap: wrap; gap: 10px; margin: 8px 0 0; }
+.support-jump a { flex: 1 1 200px; padding: 14px 18px; border-radius: 12px; background: var(--brand-soft); color: var(--brand); font-weight: 700; text-align: center; text-decoration: none; }
+.support-jump a:hover { background: var(--brand); color: #fff; }
 .q-link { position: relative; display: inline-flex; vertical-align: -2px; margin-left: 8px; padding: 2px; border-radius: 6px; color: var(--muted); opacity: .55; }
 .q-link:hover, .q-link:focus-visible { opacity: 1; color: var(--brand); }
 .q-link[data-copied]::after { content: attr(data-copied); position: absolute; bottom: calc(100% + 6px); left: 50%; transform: translateX(-50%); padding: 4px 8px; border-radius: 6px; background: var(--text); color: var(--card); font-size: 12px; font-weight: 600; white-space: nowrap; }
