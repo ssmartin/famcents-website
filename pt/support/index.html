@@ -87,7 +87,7 @@
         </div>
 
         <h2>Sincronizar a dois</h2>
-        <details>
+        <details id="pairing">
           <summary>Como configuro a sincronização com meu parceiro(a)?</summary>
           <p>Vocês pareiam os celulares uma única vez, com um código de 6 dígitos. Os dois celulares precisam ter o
             app instalado.</p>
@@ -103,14 +103,14 @@
           <p>O código nunca é enviado a lugar nenhum: os dois celulares o usam para combinar uma chave que só eles
             conhecem, e tudo o que trocam é criptografado com ela.</p>
         </details>
-        <details>
+        <details id="different-wifi">
           <summary>Não estamos na mesma rede Wi-Fi. Ainda dá para parear?</summary>
           <p>Sim: ative o hotspot de um dos celulares e conecte o outro celular a ele – isso também é uma rede Wi-Fi em
             comum. Depois façam o pareamento normalmente, com o app aberto nos dois celulares.</p>
           <p>Depois de pareados, vocês também podem sincronizar sem uma rede Wi-Fi em comum, enviando um arquivo: veja
             “Como sincronizamos quando não estamos juntos?”</p>
         </details>
-        <details>
+        <details id="syncing">
           <summary>Como sincronizamos depois disso?</summary>
           <p>Toque em ⇄ “Sincronizar” no Resumo quando quiser, por exemplo uma vez por dia ou no fim da semana. Com o
             app aberto nos dois celulares, um toque atualiza os dois, sem nada para enviar ou aceitar:</p>
@@ -122,12 +122,12 @@
           <p>Não estão juntos? Quando a sincronização não encontra o outro celular, escolha “Enviar um arquivo”: seu
             parceiro(a) abre o arquivo no app e as alterações dele(a) voltam do mesmo jeito.</p>
         </details>
-        <details>
+        <details id="iphone-and-android">
           <summary>A sincronização funciona entre um iPhone e um Android?</summary>
           <p>Sim. O pareamento e a sincronização funcionam entre um iPhone e um Android do mesmo jeito que entre dois
             iPhones ou dois Androids: na mesma rede Wi-Fi com um toque e, se não, com um arquivo.</p>
         </details>
-        <details>
+        <details id="sync-cant-reach">
           <summary>A sincronização não encontra o outro celular</summary>
           <p>Nesse caso, o app pergunta o que fazer: “Tentar de novo”, “Enviar um arquivo” ou “Parear de novo”.
             Para a sincronização encontrar o outro celular, confira:</p>
@@ -146,7 +146,7 @@
               pareiem com um código, como na primeira vez.</li>
           </ul>
         </details>
-        <details>
+        <details id="what-is-shared">
           <summary>O que é compartilhado e o que fica em cada celular?</summary>
           <p>Compartilhados: lançamentos, categorias, orçamentos, contas e lançamentos recorrentes. Cada celular mantém
             sua própria moeda, lembretes, bloqueio do app, aparência e Pro.</p>
@@ -161,7 +161,7 @@
           <p>Já sincronizaram com moedas diferentes? Mude um dos celulares para a moeda do outro. Os valores já
             lançados mantêm seus números, então edite os lançamentos feitos na outra moeda com o valor certo.</p>
         </details>
-        <details>
+        <details id="undo-sync">
           <summary>Dá para desfazer uma sincronização?</summary>
           <p>Sim. Abra Ajustes → Sincronização com parceiro(a) e toque em “Desfazer a última sincronização”. Seus dados
             voltam a ser como eram logo antes dessa sincronização; o que você adicionou ou alterou depois também é
@@ -178,7 +178,7 @@
               backup”.</li>
           </ul>
         </details>
-        <details>
+        <details id="unpair">
           <summary>Como desfazemos o pareamento ou pareamos um celular novo?</summary>
           <p>Abra Ajustes → Sincronização com parceiro(a):</p>
           <ul>
@@ -191,7 +191,7 @@
               que ele(a) adicionou continua sendo dele(a).</li>
           </ul>
         </details>
-        <details>
+        <details id="sync-apart">
           <summary>Como sincronizamos quando não estamos juntos?</summary>
           <p>Envie suas alterações em um arquivo, por qualquer app de mensagens, e-mail ou AirDrop:</p>
           <ol>
@@ -207,7 +207,7 @@
           <p>O arquivo é criptografado: só os celulares pareados conseguem lê-lo. Se ele não abrir, veja a próxima
             pergunta.</p>
         </details>
-        <details>
+        <details id="sync-file">
           <summary>Um arquivo de sincronização não abre</summary>
           <ul>
             <li><strong>O Android diz que o tipo de arquivo não é compatível</strong> (Quick Share): abra o arquivo
@@ -222,7 +222,7 @@
               atualizar o app e depois pareiem os celulares com um código.</li>
           </ul>
         </details>
-        <details>
+        <details id="partner-pro">
           <summary>Meu parceiro(a) também ganha o Pro?</summary>
           <p>Não: o Pro desbloqueia o app no celular em que foi comprado (e nos seus outros celulares com o mesmo ID Apple ou Conta do Google). O celular do seu parceiro(a) continua no plano grátis.</p>
           <p>O que você configura com o Pro chega mesmo assim ao seu parceiro(a), porque a sincronização é grátis para todos: ele(a) vê todos os seus orçamentos e pode alterá-los, e os lançamentos das suas transações recorrentes são adicionados nos dois celulares. Mas no celular dele(a), criar lançamentos recorrentes ou mais de 3 orçamentos, carteiras, estatísticas além do mês e relatórios do Excel precisam do Pro lá também.</p>
@@ -230,23 +230,23 @@
         </details>
 
         <h2>Pro e compras</h2>
-        <details>
+        <details id="restore-pro">
           <summary>Como recupero o Pro num celular novo ou depois de reinstalar?</summary>
           <p>Abra a tela do Pro (Ajustes → o cartão do Pro) e toque em “Restaurar compra”, conectado com o mesmo ID
             Apple ou a mesma Conta do Google com que você comprou.</p>
         </details>
-        <details>
+        <details id="pro-price">
           <summary>Quanto custa o Pro?</summary>
           <p>O Pro é uma compra única, não uma assinatura. A App Store ou o Google Play definem o preço na moeda do seu país, e a tela do Pro no app mostra esse preço. O Pro que você comprou continua seu, também num celular novo (“Restaurar compra”).</p>
         </details>
-        <details>
+        <details id="refund">
           <summary>Posso pedir reembolso?</summary>
           <p>As compras são feitas pela Apple e pelo Google, então o reembolso é pedido a eles: no iPhone em
             reportaproblem.apple.com, no Android pelo histórico de pedidos do Google Play.</p>
         </details>
 
         <h2>Orçamentos e lançamentos recorrentes</h2>
-        <details>
+        <details id="budgets">
           <summary>Como funcionam os orçamentos e os alertas de orçamento?</summary>
           <p>Abra a aba Orçamentos e toque numa categoria para definir o orçamento mensal dela. A barra mostra quanto já
             foi gasto, contando as despesas dos dois celulares se vocês sincronizam. A versão grátis tem até 3
@@ -259,7 +259,7 @@
             em “Silenciar em …” no alerta para silenciá-lo nessa categoria até o fim do mês; para reativar, toque na
             categoria na aba Orçamentos e escolha “Reativar”.</p>
         </details>
-        <details>
+        <details id="recurring">
           <summary>Como funcionam os lançamentos recorrentes?</summary>
           <p>Para aluguel, assinaturas ou salário (Pro): ao adicionar o lançamento, escolha Repetir → Semanal, Mensal ou
             Anual. O app adiciona cada um no dia certo quando você o abre; se você ficou um tempo sem abrir, os
@@ -269,8 +269,36 @@
             adicionado uma única vez.</p>
         </details>
 
+        <h2>Metas de economia</h2>
+        <details id="goals">
+          <summary>Como funcionam as metas?</summary>
+          <p>As metas (Pro) ajudam você a juntar dinheiro para algo, como uma viagem ou um carro. Na aba Orçamentos,
+            escolha “Metas” no topo e toque em “Adicionar meta”: dê um nome, um valor e, se quiser, um mês para
+            alcançá-la. A meta mostra então quanto guardar a cada mês.</p>
+          <p>O dinheiro de uma meta fica numa conta própria, por isso adicionar uma meta ativa as contas. Em “Guardado
+            em”, escolha uma conta nova com o nome da meta (com o que você já guardou como saldo inicial) ou uma conta
+            que você já tem.</p>
+          <p>Para guardar dinheiro, toque na meta → “Guardar dinheiro”: é uma transferência de outra conta para a conta
+            da meta, e a meta mostra quanto já foi, por exemplo “R$ 200 de R$ 2.000”. Se vocês sincronizam, seu par
+            também vê suas metas e o progresso delas; para alterá-las, é preciso ter o Pro no outro celular.</p>
+        </details>
+        <details id="goal-reached">
+          <summary>O que acontece quando uma meta é alcançada?</summary>
+          <p>A transferência que alcança o valor mostra “🎉 Meta alcançada”. A meta fica marcada com ✓ Alcançada, e em
+            Contas a conta dela mostra “Meta alcançada ✓”.</p>
+          <p>O dinheiro continua na conta da meta, e você pode gastar dela como de qualquer conta. Para uma viagem, toque
+            na meta → “Usar para novos lançamentos”: os novos lançamentos neste celular começam então nessa conta
+            (“Parar de usar para novos lançamentos” volta atrás). Se você gastar antes de tocar em “Meta concluída”, a
+            meta volta a mostrar o valor menor.</p>
+          <p>Quando terminar, toque em “Meta concluída” embaixo da meta. A meta sai de Metas; a conta e o dinheiro dela
+            ficam em Contas. Quando a conta estiver vazia, ou para mover o que sobrou, abra-a em Contas e escolha
+            “Encerrar conta”: o que sobrou vai para outra conta como transferência.</p>
+          <p>Para desistir de uma meta antes de alcançá-la, toque nela → “Editar meta” → “Remover meta”. Assim também a
+            conta e o dinheiro dela ficam.</p>
+        </details>
+
         <h2>Widget da tela inicial</h2>
-        <details>
+        <details id="widget">
           <summary>Como adiciono o widget do OurCents?</summary>
           <p>Com o widget você adiciona uma despesa com um toque – ou toca em “Fale” e é só falar. Ele não mostra valores, e o bloqueio do app continua pedindo antes.</p>
           <ul>
@@ -280,7 +308,7 @@
         </details>
 
         <h2>Lembretes</h2>
-        <details>
+        <details id="reminders">
           <summary>O lembrete não chega, ou chega atrasado</summary>
           <p>Muitos celulares Android seguram os lembretes para economizar bateria. O app pergunta sobre isso quando
             você ativa o lembrete, e Ajustes → Lembretes e alertas mostra uma dica com um link para a página do app nas configurações do
@@ -300,7 +328,7 @@
         </details>
 
         <h2>Seus dados</h2>
-        <details>
+        <details id="new-phone">
           <summary>Como passo meus dados para um celular novo?</summary>
           <p>Normalmente você não precisa fazer nada. O app guarda os dados no seu celular, e eles fazem parte do
             backup do próprio celular: no iPhone, no Backup do iCloud ou quando você passa para um iPhone novo com o
@@ -310,19 +338,19 @@
             em Ajustes → Backup → “Criar backup” e salve o arquivo (por exemplo no iCloud Drive, no Google Drive ou por
             e-mail). No celular novo, use Ajustes → Backup → “Restaurar de um backup”.</p>
         </details>
-        <details>
+        <details id="lost-phone">
           <summary>Vocês conseguem recuperar meus dados se eu perder o celular?</summary>
           <p>Não. O app não tem servidor, então nunca temos uma cópia dos seus dados. Faça backup com frequência,
             ou sincronize com seu parceiro(a): assim o celular dele(a) também tem uma cópia dos dados que vocês
             compartilham.</p>
         </details>
-        <details>
+        <details id="delete-data">
           <summary>Como apago todos os meus dados?</summary>
           <p>Ajustes → Dados → “Apagar todos os dados”, ou desinstale o app. O app não guarda nada em nenhum servidor. O backup do próprio celular (Google ou iCloud) ainda pode ter uma cópia mais antiga até ser atualizado, e reinstalar o app pode trazer essa cópia de volta. Arquivos de backup, exportações e arquivos de sincronização que você mesmo salvou ou enviou ficam onde você os deixou.</p>
         </details>
 
         <h2>Voz e ajuda</h2>
-        <details>
+        <details id="voice">
           <summary>A entrada por voz não me entende</summary>
           <p>Diga primeiro o valor, depois a categoria e então uma descrição, por exemplo “45 mercado feira”. Confira
             nas configurações do seu celular se o OurCents pode usar o microfone e o reconhecimento de fala.</p>
@@ -339,7 +367,7 @@
             ou nas configurações de voz do app Google). No iPhone, todos funcionam com conexão à internet; sem ela, só os
             idiomas que o seu iPhone reconhece offline.</p>
         </details>
-        <details>
+        <details id="report-a-problem">
           <summary>Algo não está funcionando. Como aviso vocês?</summary>
           <p>No app, vá em Ajustes → Falar com o suporte. Você pode incluir informações de diagnóstico: a versão do
             app, o modelo do seu celular e o que o app fez recentemente (telas, sincronizações, erros), nunca seus
@@ -357,5 +385,6 @@
     </div>
   </footer>
   <script src="/assets/menu.js" defer></script>
+  <script src="/assets/faq.js" defer></script>
 </body>
 </html>

@@ -12,3 +12,10 @@ document.addEventListener('keydown', (e) => {
     menu.querySelector('summary').focus();
   });
 });
+
+// Switching language keeps the question you're on (support page: the ids are the same in every language).
+document.querySelectorAll('details.lang-menu a').forEach((a) => {
+  a.addEventListener('click', () => {
+    if (location.hash) a.href = a.href.split('#')[0] + location.hash;
+  });
+});

@@ -87,7 +87,7 @@
         </div>
 
         <h2>Sincronizarea în doi</h2>
-        <details>
+        <details id="pairing">
           <summary>Cum configurez sincronizarea în doi?</summary>
           <p>Asociați telefoanele o singură dată, cu un cod din 6 cifre. Aveți nevoie amândoi de aplicație.</p>
           <ol>
@@ -102,14 +102,14 @@
           <p>Codul nu e trimis nicăieri: cele două telefoane îl folosesc ca să stabilească o cheie pe care doar ele o
             știu, iar tot ce își trimit e criptat cu ea.</p>
         </details>
-        <details>
+        <details id="different-wifi">
           <summary>Nu suntem în aceeași rețea Wi-Fi. Ne putem asocia totuși?</summary>
           <p>Da: pornește hotspotul personal pe un telefon și conectează-l pe celălalt la el – și asta e o rețea Wi-Fi
             comună. Apoi vă asociați ca de obicei, cu aplicația deschisă pe ambele telefoane.</p>
           <p>Odată asociați, vă puteți sincroniza și fără o rețea Wi-Fi comună, trimițând un fișier: vezi „Cum ne
             sincronizăm când nu suntem împreună?”</p>
         </details>
-        <details>
+        <details id="syncing">
           <summary>Cum ne sincronizăm după aceea?</summary>
           <p>Atinge ⇄ „Sincronizează” în Pe scurt oricând vrei, de exemplu o dată pe zi sau la sfârșitul săptămânii. Cu
             aplicația deschisă pe ambele telefoane, o singură atingere le actualizează pe amândouă, fără nimic de trimis
@@ -122,12 +122,12 @@
           <p>Nu sunteți împreună? Când sincronizarea nu ajunge la celălalt telefon, alege „Trimite un fișier”:
             fișierul se deschide în aplicație pe celălalt telefon, iar modificările de acolo vin înapoi pe același drum.</p>
         </details>
-        <details>
+        <details id="iphone-and-android">
           <summary>Funcționează sincronizarea între un iPhone și un telefon Android?</summary>
           <p>Da. Asocierea și sincronizarea funcționează între un iPhone și un telefon Android la fel ca între două
             iPhone-uri sau două telefoane Android: în aceeași rețea Wi-Fi cu o atingere, altfel cu un fișier.</p>
         </details>
-        <details>
+        <details id="sync-cant-reach">
           <summary>Sincronizarea nu ajunge la celălalt telefon</summary>
           <p>Aplicația te întreabă atunci ce vrei să faci: „Încearcă din nou”, „Trimite un fișier” sau „Asociază din
             nou”. Ca sincronizarea să găsească celălalt telefon, verifică:</p>
@@ -146,7 +146,7 @@
               asociați-vă cu un cod, ca prima dată.</li>
           </ul>
         </details>
-        <details>
+        <details id="what-is-shared">
           <summary>Ce se sincronizează și ce rămâne pe fiecare telefon?</summary>
           <p>Se sincronizează: tranzacțiile, categoriile, bugetele, conturile și tranzacțiile recurente. Fiecare telefon
             își păstrează propria monedă, mementourile, blocarea aplicației, aspectul și Pro.</p>
@@ -160,7 +160,7 @@
           <p>Ați sincronizat deja cu monede diferite? Treceți unul dintre telefoane pe moneda celuilalt. Sumele deja
             introduse își păstrează numărul, așa că modificați tranzacțiile făcute în cealaltă monedă la suma corectă.</p>
         </details>
-        <details>
+        <details id="undo-sync">
           <summary>Pot anula o sincronizare?</summary>
           <p>Da. Deschide Setări → Sincronizare în doi și atinge „Anulează ultima sincronizare”. Datele tale revin
             la cum erau chiar înainte de acea sincronizare; tot ce ai adăugat sau modificat de atunci se anulează și
@@ -178,7 +178,7 @@
               rezervă → „Restaurează din copia de rezervă”.</li>
           </ul>
         </details>
-        <details>
+        <details id="unpair">
           <summary>Cum încheiem asocierea sau ne asociem cu un telefon nou?</summary>
           <p>Deschide Setări → Sincronizare în doi:</p>
           <ul>
@@ -191,7 +191,7 @@
               rămâne cu același nume.</li>
           </ul>
         </details>
-        <details>
+        <details id="sync-apart">
           <summary>Cum ne sincronizăm când nu suntem împreună?</summary>
           <p>Trimite modificările tale ca fișier, prin orice aplicație de mesagerie, e-mail sau AirDrop:</p>
           <ol>
@@ -207,7 +207,7 @@
           <p>Fișierul este criptat: doar telefoanele voastre asociate îl pot citi. Dacă nu se deschide, vezi
             întrebarea următoare.</p>
         </details>
-        <details>
+        <details id="sync-file">
           <summary>Un fișier de sincronizare nu se deschide</summary>
           <ul>
             <li><strong>„Tip de fișier neacceptat”</strong> (Android, Quick Share): deschide fișierul din „Descărcări”,
@@ -222,7 +222,7 @@
               pe celălalt telefon, apoi asociați telefoanele cu un cod.</li>
           </ul>
         </details>
-        <details>
+        <details id="partner-pro">
           <summary>Primește și partenerul meu Pro?</summary>
           <p>Nu: Pro deblochează aplicația pe telefonul pe care a fost cumpărat (și pe celelalte telefoane ale tale cu același ID Apple sau cont Google). Telefonul partenerului rămâne pe varianta gratuită.</p>
           <p>Ce configurezi cu Pro ajunge totuși la partener, pentru că sincronizarea în doi e gratuită pentru toată lumea: vede toate bugetele tale și le poate modifica, iar intrările tranzacțiilor recurente se adaugă pe ambele telefoane. Pe telefonul lui, însă, configurarea tranzacțiilor recurente sau a mai mult de 3 bugete, conturile, statisticile pe perioade mai lungi de o lună și rapoartele Excel au nevoie de Pro și acolo.</p>
@@ -230,23 +230,23 @@
         </details>
 
         <h2>Pro și achiziții</h2>
-        <details>
+        <details id="restore-pro">
           <summary>Cum recuperez Pro pe un telefon nou sau după reinstalare?</summary>
           <p>Deschide ecranul Pro (Setări → cardul Pro) și atinge „Restaurează achiziția”, conectat cu același ID Apple
             sau cont Google cu care l-ai cumpărat.</p>
         </details>
-        <details>
+        <details id="pro-price">
           <summary>Cât costă Pro?</summary>
           <p>Pro e o cumpărare unică, nu un abonament. Prețul în moneda țării tale îl stabilește App Store sau Google Play, iar ecranul Pro din aplicație îl afișează. Pro-ul cumpărat rămâne al tău, și pe un telefon nou („Restaurează achiziția”).</p>
         </details>
-        <details>
+        <details id="refund">
           <summary>Pot primi banii înapoi?</summary>
           <p>Achizițiile sunt gestionate de Apple și Google, așa că rambursările se cer de la ei: pe iPhone la
             reportaproblem.apple.com, pe Android din istoricul comenzilor din Google Play.</p>
         </details>
 
         <h2>Bugete și tranzacții recurente</h2>
-        <details>
+        <details id="budgets">
           <summary>Cum funcționează bugetele și alertele de buget?</summary>
           <p>Deschide fila „Bugete” și atinge o categorie ca să-i setezi bugetul lunar. Bara arată cât s-a cheltuit din
             el, cu cheltuielile de pe ambele telefoane dacă vă sincronizați. Versiunea gratuită are până la 3 bugete, Pro
@@ -259,7 +259,7 @@
             alerte în …” în alertă ca s-o oprești pentru acea categorie până la sfârșitul lunii; ca s-o pornești din
             nou, atinge categoria în fila „Bugete” și alege „Pornește din nou”.</p>
         </details>
-        <details>
+        <details id="recurring">
           <summary>Cum funcționează tranzacțiile recurente?</summary>
           <p>Pentru chirie, abonamente sau salariu (Pro): când adaugi tranzacția, alege „Repetă” → Săptămânal, Lunar sau
             Anual. Fiecare tranzacție e adăugată în ziua ei când deschizi aplicația; dacă n-ai deschis-o de ceva vreme, cele ratate
@@ -269,8 +269,36 @@
             adaugă o singură dată.</p>
         </details>
 
+        <h2>Obiective de economisire</h2>
+        <details id="goals">
+          <summary>Cum funcționează obiectivele?</summary>
+          <p>Obiectivele (Pro) te ajută să strângi bani pentru ceva, de exemplu o vacanță sau o mașină. În fila „Bugete”
+            alege sus „Obiective” și atinge „Adaugă obiectiv”: dă-i un nume, o sumă țintă și, dacă vrei, luna până în
+            care vrei s-o atingi. Obiectivul arată apoi cât să pui deoparte în fiecare lună.</p>
+          <p>Banii unui obiectiv stau într-un cont separat, de aceea un obiectiv pornește conturile. La „Economisit în”
+            alegi un cont nou cu numele obiectivului (cu ce ai strâns deja ca sold inițial) sau un cont pe care îl ai
+            deja.</p>
+          <p>Ca să pui bani deoparte, atinge obiectivul → „Pune bani deoparte”: e un transfer din alt cont în contul
+            obiectivului, iar obiectivul arată cât ai strâns, de exemplu „200 lei din 2.000 lei”. Dacă vă sincronizați,
+            și partenerul vede obiectivele și progresul lor; pentru modificarea lor e nevoie de Pro pe celălalt telefon.</p>
+        </details>
+        <details id="goal-reached">
+          <summary>Ce se întâmplă când un obiectiv e atins?</summary>
+          <p>Transferul care atinge suma țintă afișează „🎉 Obiectiv atins”. Obiectivul e marcat apoi cu ✓ Atins, iar la
+            „Conturi” contul lui arată „Obiectiv atins ✓”.</p>
+          <p>Banii rămân în contul obiectivului și poți cheltui din el ca din orice cont. Pentru o călătorie, atinge
+            obiectivul → „Folosește pentru tranzacții noi”: tranzacțiile noi de pe acest telefon pornesc atunci din acel
+            cont („Nu mai folosi pentru tranzacții noi” revine). Dacă cheltui înainte să atingi „Obiectiv încheiat”,
+            obiectivul arată din nou suma mai mică.</p>
+          <p>Când ai terminat, atinge „Obiectiv încheiat” sub obiectiv. Obiectivul dispare din „Obiective”; contul și
+            banii lui rămân la „Conturi”. Când contul e gol, sau ca să muți ce a rămas, deschide-l la „Conturi” și alege
+            „Închide contul”: ce a rămas trece printr-un transfer în alt cont.</p>
+          <p>Ca să renunți la un obiectiv înainte să-l atingi, atinge-l → „Editează obiectivul” → „Șterge obiectivul”. Și
+            atunci contul și banii lui rămân.</p>
+        </details>
+
         <h2>Widgetul de pe ecranul principal</h2>
-        <details>
+        <details id="widget">
           <summary>Cum adaug widgetul OurCents?</summary>
           <p>Cu widgetul adaugi o cheltuială cu o atingere – sau atingi „Spune” și doar o spui. Nu arată sume, iar blocarea aplicației cere tot întâi deblocarea.</p>
           <ul>
@@ -280,7 +308,7 @@
         </details>
 
         <h2>Mementouri</h2>
-        <details>
+        <details id="reminders">
           <summary>Mementoul nu vine sau vine târziu</summary>
           <p>Multe telefoane Android amână mementourile ca să economisească bateria. Aplicația te întreabă despre asta
             când activezi mementoul, iar Setări → Mementouri și alerte arată un sfat cu un link către pagina aplicației din setările telefonului
@@ -300,7 +328,7 @@
         </details>
 
         <h2>Datele tale</h2>
-        <details>
+        <details id="new-phone">
           <summary>Cum îmi mut datele pe un telefon nou?</summary>
           <p>De obicei nu trebuie să faci nimic. Aplicația își păstrează datele pe telefon, iar ele fac parte din backupul
             telefonului: pe iPhone în Backup iCloud sau când treci pe un iPhone nou cu Pornire rapidă; pe Android în
@@ -311,19 +339,19 @@
             Google Drive sau pe e-mail). Pe telefonul nou, folosește Setări → Copie de rezervă → „Restaurează din copia de
             rezervă”.</p>
         </details>
-        <details>
+        <details id="lost-phone">
           <summary>Îmi puteți recupera datele dacă pierd telefonul?</summary>
           <p>Nu. Aplicația nu are server, așa că noi nu avem niciodată o copie a datelor tale. Fă regulat o copie de
             rezervă sau sincronizează telefoanele: celălalt telefon are atunci și el o copie a datelor voastre
             comune.</p>
         </details>
-        <details>
+        <details id="delete-data">
           <summary>Cum îmi șterg toate datele?</summary>
           <p>Setări → Date → „Șterge toate datele” sau dezinstalează aplicația. Aplicația nu păstrează nimic pe vreun server. Backupul telefonului (Google sau iCloud) poate păstra o copie mai veche până la următoarea actualizare, iar o reinstalare a aplicației poate aduce înapoi acea copie. Copiile de rezervă, exporturile și fișierele de sincronizare pe care le-ai salvat sau trimis chiar tu rămân acolo unde le-ai pus.</p>
         </details>
 
         <h2>Introducere vocală și ajutor</h2>
-        <details>
+        <details id="voice">
           <summary>Introducerea vocală nu mă înțelege</summary>
           <p>Spune întâi suma, apoi categoria, apoi o notă, de exemplu „45 alimente supermarket”. Verifică în Setările
             telefonului dacă OurCents are voie să folosească microfonul și recunoașterea vorbirii.</p>
@@ -340,7 +368,7 @@
             Vorbire, sau din setările vocale ale aplicației Google). Pe iPhone, toate cele opt merg cu conexiune la
             internet; fără internet, doar limbile pe care iPhone-ul le recunoaște offline.</p>
         </details>
-        <details>
+        <details id="report-a-problem">
           <summary>Ceva nu funcționează. Cum raportez?</summary>
           <p>În aplicație, mergi la Setări → Contactează suportul tehnic. Poți alege să incluzi informațiile de
             diagnostic: conțin versiunea aplicației, modelul telefonului și ce a făcut aplicația recent (ecrane,
@@ -358,5 +386,6 @@
     </div>
   </footer>
   <script src="/assets/menu.js" defer></script>
+  <script src="/assets/faq.js" defer></script>
 </body>
 </html>

@@ -87,7 +87,7 @@
         </div>
 
         <h2>Mit Partner teilen</h2>
-        <details>
+        <details id="pairing">
           <summary>Wie richte ich den Abgleich mit meinem Partner ein?</summary>
           <p>Ihr koppelt eure Handys einmal, mit einem 6-stelligen Code. Ihr braucht beide die App.</p>
           <ol>
@@ -102,14 +102,14 @@
           <p>Der Code wird nirgendwohin gesendet: Die beiden Handys vereinbaren damit einen Schlüssel, den nur sie
             kennen, und alles, was sie austauschen, ist damit verschlüsselt.</p>
         </details>
-        <details>
+        <details id="different-wifi">
           <summary>Wir sind nicht im selben WLAN. Können wir trotzdem koppeln?</summary>
           <p>Ja: Schalte auf einem Handy den persönlichen Hotspot ein und verbinde das andere damit – das ist auch ein
             gemeinsames WLAN. Dann koppelt ihr wie gewohnt, mit der App auf beiden Handys offen.</p>
           <p>Einmal gekoppelt, könnt ihr auch ohne gemeinsames WLAN abgleichen, mit einer Datei: siehe „Wie können wir
             abgleichen, wenn wir nicht zusammen sind?“</p>
         </details>
-        <details>
+        <details id="syncing">
           <summary>Wie gleichen wir danach ab?</summary>
           <p>Tippe auf der Übersicht auf ⇄ „Abgleichen“, wann immer du willst, zum Beispiel einmal am Tag oder am Ende
             der Woche. Ist die App auf beiden Handys geöffnet, bringt ein Tippen beide auf denselben Stand, ohne etwas
@@ -122,12 +122,12 @@
           <p>Nicht zusammen? Wenn der Abgleich das Handy deines Partners nicht erreicht, wähle „Datei senden“: Dein
             Partner öffnet sie in der App, und seine Änderungen kommen auf demselben Weg zurück.</p>
         </details>
-        <details>
+        <details id="iphone-and-android">
           <summary>Funktioniert der Abgleich zwischen iPhone und Android?</summary>
           <p>Ja. Koppeln und Abgleichen funktionieren zwischen einem iPhone und einem Android-Handy genauso wie
             zwischen zwei iPhones oder zwei Android-Handys: im selben WLAN mit einem Tippen, sonst mit einer Datei.</p>
         </details>
-        <details>
+        <details id="sync-cant-reach">
           <summary>Der Abgleich erreicht das Handy meines Partners nicht</summary>
           <p>Die App fragt dann, was du tun möchtest: „Noch einmal versuchen“, „Datei senden“ oder „Neu koppeln“.
             Damit der Abgleich das andere Handy findet, prüfe:</p>
@@ -147,7 +147,7 @@
               koppelt mit einem Code, wie beim ersten Mal.</li>
           </ul>
         </details>
-        <details>
+        <details id="what-is-shared">
           <summary>Was wird geteilt, und was bleibt auf jedem Handy?</summary>
           <p>Geteilt werden Buchungen, Kategorien, Budgets, Konten und wiederkehrende Buchungen. Jedes Handy behält
             seine eigene Währung, Erinnerungen, App-Sperre, Darstellung und Pro.</p>
@@ -163,7 +163,7 @@
             eingetragene Beträge behalten ihre Zahl; ändere also die Einträge aus der anderen Währung auf den
             richtigen Betrag.</p>
         </details>
-        <details>
+        <details id="undo-sync">
           <summary>Kann man einen Abgleich rückgängig machen?</summary>
           <p>Ja. Öffne Einstellungen → Partner-Abgleich und tippe auf „Letzten Abgleich rückgängig machen“. Deine Daten
             sind dann wieder auf dem Stand direkt vor diesem Abgleich; was du seitdem hinzugefügt oder geändert hast,
@@ -180,7 +180,7 @@
               „Aus Sicherung wiederherstellen“.</li>
           </ul>
         </details>
-        <details>
+        <details id="unpair">
           <summary>Wie heben wir die Kopplung auf oder koppeln ein neues Handy?</summary>
           <p>Öffne Einstellungen → Partner-Abgleich:</p>
           <ul>
@@ -193,7 +193,7 @@
               was er hinzugefügt hat, seins.</li>
           </ul>
         </details>
-        <details>
+        <details id="sync-apart">
           <summary>Wie können wir abgleichen, wenn wir nicht zusammen sind?</summary>
           <p>Sende deine Änderungen als Datei, mit einer beliebigen Messenger-App, per E-Mail oder AirDrop:</p>
           <ol>
@@ -209,7 +209,7 @@
           <p>Die Datei ist verschlüsselt: Nur eure gekoppelten Handys können sie lesen. Wenn sie sich nicht öffnet,
             siehe die nächste Frage.</p>
         </details>
-        <details>
+        <details id="sync-file">
           <summary>Eine Abgleichsdatei öffnet sich nicht</summary>
           <ul>
             <li><strong>„Nicht unterstützter Dateityp“</strong> (Android, Quick Share): Öffne die Datei über „Downloads“
@@ -224,7 +224,7 @@
               zu aktualisieren, und koppelt eure Handys dann mit einem Code.</li>
           </ul>
         </details>
-        <details>
+        <details id="partner-pro">
           <summary>Bekommt mein Partner Pro auch?</summary>
           <p>Nein: Pro schaltet die App auf dem Handy frei, auf dem es gekauft wurde (und auf deinen anderen Handys mit derselben Apple-ID bzw. demselben Google-Konto). Das Handy deines Partners bleibt bei der kostenlosen Version.</p>
           <p>Was du mit Pro anlegst, kommt trotzdem bei deinem Partner an, denn der Partner-Abgleich ist für alle kostenlos: Er sieht alle deine Budgets und kann sie ändern, und die Einträge deiner wiederkehrenden Buchungen landen auf beiden Handys. Auf seinem eigenen Handy brauchen aber wiederkehrende Buchungen anlegen, mehr als 3 Budgets, Konten, Statistiken über den Monat hinaus und Excel-Berichte dort ebenfalls Pro.</p>
@@ -232,23 +232,23 @@
         </details>
 
         <h2>Pro und Käufe</h2>
-        <details>
+        <details id="restore-pro">
           <summary>Wie bekomme ich Pro auf einem neuen Handy oder nach einer Neuinstallation zurück?</summary>
           <p>Öffne den Pro-Bildschirm (Einstellungen → die Pro-Karte) und tippe auf „Kauf wiederherstellen“, angemeldet
             mit derselben Apple-ID bzw. demselben Google-Konto, mit dem du gekauft hast.</p>
         </details>
-        <details>
+        <details id="pro-price">
           <summary>Was kostet Pro?</summary>
           <p>Pro ist ein einmaliger Kauf, kein Abo. Den Preis in der Währung deines Landes legen der App Store bzw. Google Play fest; der Pro-Bildschirm in der App zeigt ihn an. Gekauftes Pro bleibt deins, auch auf einem neuen Handy („Kauf wiederherstellen“).</p>
         </details>
-        <details>
+        <details id="refund">
           <summary>Kann ich mein Geld zurückbekommen?</summary>
           <p>Käufe werden von Apple und Google abgewickelt, deshalb beantragst du Erstattungen bei ihnen: auf dem iPhone
             unter reportaproblem.apple.com, auf Android über den Bestellverlauf von Google Play.</p>
         </details>
 
         <h2>Budgets und wiederkehrende Buchungen</h2>
-        <details>
+        <details id="budgets">
           <summary>Wie funktionieren Budgets und Budget-Warnungen?</summary>
           <p>Öffne den Tab „Budgets“ und tippe auf eine Kategorie, um ihr monatliches Budget festzulegen. Der Balken
             zeigt, wie viel davon ausgegeben ist, mit den Ausgaben von beiden Handys, wenn ihr abgleicht. Die kostenlose
@@ -261,7 +261,7 @@
             „Für … stumm“ in der Warnung schaltest du sie für diese Kategorie bis zum Monatsende aus; wieder
             einschalten: im Tab „Budgets“ auf die Kategorie tippen und „Wieder einschalten“ wählen.</p>
         </details>
-        <details>
+        <details id="recurring">
           <summary>Wie funktionieren wiederkehrende Buchungen?</summary>
           <p>Für Miete, Abos oder Gehalt (Pro): Wähle beim Hinzufügen der Buchung „Wiederholen“ → Wöchentlich,
             Monatlich oder Jährlich. Die App trägt jede an ihrem Tag ein, wenn du sie öffnest; warst du länger nicht
@@ -271,8 +271,37 @@
             nur einmal eingetragen.</p>
         </details>
 
+        <h2>Sparziele</h2>
+        <details id="goals">
+          <summary>Wie funktionieren Sparziele?</summary>
+          <p>Sparziele (Pro) helfen dir, auf etwas zu sparen, etwa einen Urlaub oder ein Auto. Wähle im Tab „Budgets“
+            oben „Sparziele“ und tippe auf „Ziel hinzufügen“: Gib einen Namen, einen Zielbetrag und, wenn du willst,
+            einen Monat an, bis zu dem du es schaffen willst. Das Ziel zeigt dann, wie viel du jeden Monat zurücklegen
+            musst.</p>
+          <p>Das Geld eines Ziels liegt auf einem eigenen Konto, deshalb schaltet ein Ziel die Konten ein. Unter „Gespart
+            auf“ wählst du ein neues Konto mit dem Namen des Ziels (mit dem, was du schon gespart hast, als
+            Anfangsstand) oder ein Konto, das du schon hast.</p>
+          <p>Zum Zurücklegen tippe auf das Ziel → „Geld zurücklegen“: Das ist eine Umbuchung von einem anderen Konto auf
+            das Konto des Ziels, und das Ziel zeigt, wie weit du bist, z. B. „200 € von 2.000 €“. Mit dem
+            Partner-Abgleich sieht dein Partner deine Ziele und ihren Fortschritt auch; zum Ändern braucht es Pro auf dem anderen Handy.</p>
+        </details>
+        <details id="goal-reached">
+          <summary>Was passiert, wenn ein Ziel erreicht ist?</summary>
+          <p>Die Umbuchung, die den Zielbetrag erreicht, zeigt „🎉 Ziel erreicht“. Das Ziel ist dann mit ✓ Erreicht
+            markiert, und unter „Konten“ zeigt sein Konto „Ziel erreicht ✓“.</p>
+          <p>Das Geld bleibt auf dem Konto des Ziels, und du kannst davon ausgeben wie von jedem Konto. Für eine Reise
+            tippe auf das Ziel → „Für neue Buchungen verwenden“: Neue Buchungen auf diesem Handy starten dann mit diesem
+            Konto („Nicht mehr für neue Buchungen verwenden“ stellt es zurück). Gibst du etwas aus, bevor du auf „Ziel
+            erledigt“ tippst, zeigt das Ziel wieder den kleineren Betrag.</p>
+          <p>Wenn du fertig bist, tippe unter dem Ziel auf „Ziel erledigt“. Das Ziel verschwindet aus „Sparziele“; das
+            Konto und sein Geld bleiben unter „Konten“. Ist das Konto leer, oder willst du den Rest verschieben, öffne
+            es unter „Konten“ und wähle „Konto schließen“: Der Rest geht als Umbuchung auf ein anderes Konto.</p>
+          <p>Um ein Ziel vorher aufzugeben, tippe darauf → „Ziel bearbeiten“ → „Ziel entfernen“. Auch dann bleiben das
+            Konto und sein Geld.</p>
+        </details>
+
         <h2>Widget auf dem Startbildschirm</h2>
-        <details>
+        <details id="widget">
           <summary>Wie füge ich das OurCents-Widget hinzu?</summary>
           <p>Mit dem Widget erfasst du eine Ausgabe mit einem Tipp – oder tippe auf „Sagen“ und sag sie einfach. Es zeigt keine Beträge, und die App-Sperre fragt trotzdem zuerst.</p>
           <ul>
@@ -282,7 +311,7 @@
         </details>
 
         <h2>Erinnerungen</h2>
-        <details>
+        <details id="reminders">
           <summary>Die Erinnerung kommt nicht oder zu spät</summary>
           <p>Viele Android-Handys halten Erinnerungen zurück, um Akku zu sparen. Die App fragt danach, wenn du die
             Erinnerung einschaltest, und unter Einstellungen → Erinnerungen &amp; Warnungen steht ein Tipp mit einem Link zur
@@ -305,7 +334,7 @@
         </details>
 
         <h2>Deine Daten</h2>
-        <details>
+        <details id="new-phone">
           <summary>Wie bringe ich meine Daten auf ein neues Handy?</summary>
           <p>Meist musst du gar nichts tun. Die App speichert ihre Daten auf deinem Handy, und sie sind Teil der
             Sicherung deines Handys: auf dem iPhone im iCloud-Backup oder beim Umzug auf ein neues iPhone mit
@@ -316,19 +345,19 @@
             Google Drive oder per E-Mail). Auf dem neuen Handy nutzt du Einstellungen → Sicherung → „Aus Sicherung
             wiederherstellen“.</p>
         </details>
-        <details>
+        <details id="lost-phone">
           <summary>Könnt ihr meine Daten wiederherstellen, wenn ich mein Handy verliere?</summary>
           <p>Nein. Die App hat keinen Server, wir haben also nie eine Kopie deiner Daten. Erstelle regelmäßig eine
             Sicherung oder gleiche mit deinem Partner ab: Dann hat auch sein Handy eine Kopie eurer gemeinsamen
             Daten.</p>
         </details>
-        <details>
+        <details id="delete-data">
           <summary>Wie lösche ich alle meine Daten?</summary>
           <p>Einstellungen → Daten → „Alle Daten löschen“, oder deinstalliere die App. Die App speichert nichts auf einem Server. Die eigene Sicherung deines Handys (Google oder iCloud) kann noch eine ältere Kopie enthalten, bis sie das nächste Mal aktualisiert wird, und eine Neuinstallation der App kann diese Kopie zurückbringen. Sicherungs-, Export- und Abgleichsdateien, die du selbst gespeichert oder gesendet hast, bleiben, wo du sie abgelegt hast.</p>
         </details>
 
         <h2>Spracheingabe und Hilfe</h2>
-        <details>
+        <details id="voice">
           <summary>Die Spracheingabe versteht mich nicht</summary>
           <p>Sag zuerst den Betrag, dann die Kategorie, dann eine Notiz, zum Beispiel „45 Lebensmittel Supermarkt“.
             Prüf in den Einstellungen deines Handys, ob OurCents das Mikrofon und die Spracherkennung nutzen darf.</p>
@@ -345,7 +374,7 @@
             Sprachen → Sprache, oder in den Spracheinstellungen der Google-App). Auf dem iPhone funktionieren alle
             acht mit Internetverbindung, ohne nur die Sprachen, die dein iPhone offline erkennt.</p>
         </details>
-        <details>
+        <details id="report-a-problem">
           <summary>Etwas funktioniert nicht. Wie melde ich das?</summary>
           <p>Geh in der App zu Einstellungen → Support kontaktieren. Du kannst Diagnosedaten mitsenden: die
             App-Version, dein Handymodell und das, was die App zuletzt gemacht hat (Bildschirme, Abgleiche, Fehler), nie
@@ -363,5 +392,6 @@
     </div>
   </footer>
   <script src="/assets/menu.js" defer></script>
+  <script src="/assets/faq.js" defer></script>
 </body>
 </html>

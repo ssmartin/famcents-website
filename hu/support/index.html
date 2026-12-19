@@ -88,7 +88,7 @@
         </div>
 
         <h2>Közös használat a pároddal</h2>
-        <details>
+        <details id="pairing">
           <summary>Hogyan állítom be a szinkronizálást a párommal?</summary>
           <p>A telefonokat egyszer kell párosítani, egy 6 jegyű kóddal. Mindkettőtöknek telepítenie kell az alkalmazást.</p>
           <ol>
@@ -104,14 +104,14 @@
           <p>A kódot soha nem küldik el sehová: a két telefon arra használja, hogy megállapodjon egy kulcsban, amelyet
             csak ők ismernek, és minden, amit kicserélnek, ezzel a kulccsal titkosított.</p>
         </details>
-        <details>
+        <details id="different-wifi">
           <summary>Nem vagyunk ugyanazon a Wi-Fi-n. Így is párosíthatunk?</summary>
           <p>Igen: kapcsold be az egyik telefonon a személyes hotspotot, és csatlakoztasd hozzá a másikat – ez is közös
             Wi-Fi. Utána a szokásos módon párosítsatok, mindkét telefonon nyitott alkalmazással.</p>
           <p>Párosítás után közös Wi-Fi nélkül is szinkronizálhattok, egy fájl elküldésével: lásd a „Hogyan
             szinkronizálhatunk, ha nem vagyunk együtt?” kérdést.</p>
         </details>
-        <details>
+        <details id="syncing">
           <summary>Hogyan szinkronizálunk utána?</summary>
           <p>Koppints az Áttekintésben a ⇄ „Szinkron” gombra, amikor csak szeretnéd, például naponta egyszer vagy a hét
             végén. Ha mindkét telefonon nyitva van az alkalmazás, egy koppintás mindkettőt frissíti, semmit sem kell
@@ -124,12 +124,12 @@
           <p>Nem vagytok együtt? Ha a szinkronizálás nem éri el a párod telefonját, válaszd a „Fájl küldése”
             lehetőséget: a párod megnyitja az alkalmazásban, és az ő módosításai ugyanígy jutnak vissza hozzád.</p>
         </details>
-        <details>
+        <details id="iphone-and-android">
           <summary>Működik a szinkronizálás egy iPhone és egy androidos telefon között?</summary>
           <p>Igen. A párosítás és a szinkronizálás egy iPhone és egy androidos telefon között ugyanúgy működik, mint két
             iPhone vagy két androidos telefon között: ugyanazon a Wi-Fi-n egy koppintással, máskülönben fájllal.</p>
         </details>
-        <details>
+        <details id="sync-cant-reach">
           <summary>A szinkronizálás nem éri el a párom telefonját</summary>
           <p>Ilyenkor az alkalmazás megkérdezi, mit tegyen: „Újra”, „Fájl küldése” vagy „Újrapárosítás”. Ahhoz, hogy a
             szinkronizálás megtalálja a másik telefont, ellenőrizd a következőket:</p>
@@ -148,7 +148,7 @@
               „Újrapárosítás” lehetőséget, és párosítsatok kóddal, mint először.</li>
           </ul>
         </details>
-        <details>
+        <details id="what-is-shared">
           <summary>Mi közös, és mi marad az egyes telefonokon?</summary>
           <p>Közös: a tranzakciók, a kategóriák, a keretek, a számlák és az ismétlődő tranzakciók. Minden telefonnak
             saját pénzneme, emlékeztetői, alkalmazászára, megjelenése és Pro verziója van.</p>
@@ -162,7 +162,7 @@
           <p>Már szinkronizáltatok különböző pénznemekkel? Állítsd át az egyik telefont a másik pénznemére. A már beírt
             összegek megtartják a számukat, ezért a másik pénznemben rögzített tételeket javítsd a helyes összegre.</p>
         </details>
-        <details>
+        <details id="undo-sync">
           <summary>Visszavonható egy szinkronizálás?</summary>
           <p>Igen. Nyisd meg a Beállítások → Szinkron a pároddal pontot, és koppints az „Utolsó szinkronizálás
             visszavonása” lehetőségre. Az adataid visszaállnak arra az állapotra, amelyben közvetlenül a szinkronizálás
@@ -180,7 +180,7 @@
               Biztonsági mentés → „Visszaállítás mentésből”.</li>
           </ul>
         </details>
-        <details>
+        <details id="unpair">
           <summary>Hogyan szüntetjük meg a párosítást, vagy párosítunk egy új telefont?</summary>
           <p>Nyisd meg a Beállítások → Szinkron a pároddal pontot:</p>
           <ul>
@@ -192,7 +192,7 @@
               párosítasz, mint először. A párod új telefonjával minden, amit ő adott hozzá, az övé marad.</li>
           </ul>
         </details>
-        <details>
+        <details id="sync-apart">
           <summary>Hogyan szinkronizálhatunk, ha nem vagyunk együtt?</summary>
           <p>Küldd el a módosításaidat fájlként, bármilyen üzenetküldő alkalmazással, e-mailben vagy AirDroppal:</p>
           <ol>
@@ -208,7 +208,7 @@
           <p>A fájl titkosított: csak a párosított telefonjaitok tudják olvasni. Ha nem nyílik meg, lásd a következő
             kérdést.</p>
         </details>
-        <details>
+        <details id="sync-file">
           <summary>Egy szinkronizálási fájl nem nyílik meg</summary>
           <ul>
             <li><strong>„Nem támogatott fájltípus”</strong> (Android, Quick Share): a „Megnyitás” helyett koppints a
@@ -224,7 +224,7 @@
               frissítse az alkalmazást, majd párosítsátok a telefonokat kóddal.</li>
           </ul>
         </details>
-        <details>
+        <details id="partner-pro">
           <summary>A párom is megkapja a Pro verziót?</summary>
           <p>Nem: a Pro azon a telefonon oldja fel az alkalmazást, amelyen megvásárolták (és a többi telefonodon ugyanazzal az Apple-azonosítóval vagy Google-fiókkal). A párod telefonja az ingyenes változatnál marad.</p>
           <p>Amit a Pro verzióval beállítasz, az mégis eljut a párodhoz, mert a szinkronizálás mindenkinek ingyenes: látja az összes keretedet, és módosíthatja is őket, az ismétlődő tranzakcióid tételei pedig mindkét telefonra bekerülnek. A saját telefonján viszont az ismétlődő tranzakciók vagy 3-nál több keret beállításához, a számlákhoz, az egy hónapnál hosszabb statisztikákhoz és az Excel-jelentésekhez ott is Pro kell.</p>
@@ -232,23 +232,23 @@
         </details>
 
         <h2>Pro és vásárlások</h2>
-        <details>
+        <details id="restore-pro">
           <summary>Hogyan kapom vissza a Pro verziót új telefonon vagy újratelepítés után?</summary>
           <p>Nyisd meg a Pro képernyőt (Beállítások → a Pro kártya), és koppints a „Vásárlás visszaállítása” gombra,
             ugyanazzal az Apple-azonosítóval vagy Google-fiókkal bejelentkezve, amellyel megvásároltad.</p>
         </details>
-        <details>
+        <details id="pro-price">
           <summary>Mennyibe kerül a Pro?</summary>
           <p>A Pro egyszeri vásárlás, nem előfizetés. Az árat az országod pénznemében az App Store vagy a Google Play határozza meg, és az alkalmazás Pro képernyője mutatja. A megvásárolt Pro a tiéd marad, új telefonon is („Vásárlás visszaállítása”).</p>
         </details>
-        <details>
+        <details id="refund">
           <summary>Kérhetek visszatérítést?</summary>
           <p>A vásárlásokat az Apple és a Google kezeli, ezért a visszatérítést tőlük kell kérni: iPhone-on a
             reportaproblem.apple.com oldalon, Androidon a Google Play rendelési előzményeiben.</p>
         </details>
 
         <h2>Keretek és ismétlődő tranzakciók</h2>
-        <details>
+        <details id="budgets">
           <summary>Hogyan működnek a keretek és a keretfigyelmeztetések?</summary>
           <p>Nyisd meg a Keretek lapot, és koppints egy kategóriára a havi keretének beállításához. A sáv mutatja,
             mennyit költöttetek el belőle – ha szinkronizáltok a pároddal, mindkét telefon kiadásait beszámítva. Az
@@ -263,7 +263,7 @@
             visszakapcsoláshoz koppints a kategóriára a Keretek lapon, és válaszd a „Némítás feloldása”
             lehetőséget.</p>
         </details>
-        <details>
+        <details id="recurring">
           <summary>Hogyan működnek az ismétlődő tranzakciók?</summary>
           <p>Lakbérhez, előfizetésekhez vagy fizetéshez (Pro): a tranzakció hozzáadásakor válaszd az Ismétlés → Hetente,
             Havonta vagy Évente lehetőséget. Az alkalmazás mindegyiket a maga napján adja hozzá, amikor
@@ -273,8 +273,36 @@
             tranzakciókat ismeri, és mindegyik csak egyszer kerül be.</p>
         </details>
 
+        <h2>Megtakarítási célok</h2>
+        <details id="goals">
+          <summary>Hogyan működnek a célok?</summary>
+          <p>A célok (Pro) segítenek félretenni valamire, például egy nyaralásra vagy egy autóra. A Keretek lapon válaszd
+            fent a „Célok” részt, és koppints a „Cél hozzáadása” gombra: adj meg egy nevet, egy célösszeget és, ha
+            szeretnéd, egy hónapot, amikorra el akarod érni. A cél ezután mutatja, mennyit kell havonta félretenni.</p>
+          <p>Egy cél pénze saját számlán van, ezért egy cél hozzáadása bekapcsolja a számlákat. A „Hol gyűjtöd” résznél
+            választhatsz egy új számlát a cél nevével (a már félretett összeggel nyitóegyenlegként), vagy egy meglévő
+            számlát.</p>
+          <p>Félretenni a célra koppintva → „Pénz félretétele” gombbal tudsz: ez egy átvezetés egy másik számláról a cél
+            számlájára, és a cél mutatja, hol tartasz, például „20 000 Ft / 200 000 Ft”. Ha szinkronizáltok, a párod is
+            látja a céljaidat és azok állását; módosítani a saját telefonján Pro-val tudja őket.</p>
+        </details>
+        <details id="goal-reached">
+          <summary>Mi történik, ha egy célt elértél?</summary>
+          <p>Az az átvezetés, amely eléri a célösszeget, ezt mutatja: „🎉 Cél elérve”. A cél ezután ✓ Elérve jelölést kap,
+            a Számlák között pedig a számlája mellett ez áll: „Cél elérve ✓”.</p>
+          <p>A pénz a cél számláján marad, és költhetsz belőle, mint bármelyik számláról. Utazáshoz koppints a célra →
+            „Használat az új tranzakciókhoz”: az új tranzakciók ezen a telefonon ekkor erről a számláról indulnak („Ne
+            használd az új tranzakciókhoz” visszaállítja). Ha a „Cél kész” előtt költesz belőle, a cél újra a kisebb
+            összeget mutatja.</p>
+          <p>Ha végeztél, koppints a cél alatti „Cél kész” gombra. A cél eltűnik a Célok közül; a számla és a pénze a
+            Számlák között marad. Ha a számla kiürült, vagy át akarod tenni a maradékot, nyisd meg a Számlák között, és
+            válaszd a „Számla lezárása” lehetőséget: a maradék átvezetéssel egy másik számlára kerül.</p>
+          <p>Ha még elérése előtt lemondasz egy célról, koppints rá → „Cél szerkesztése” → „Cél törlése”. A számla és a
+            pénze ekkor is megmarad.</p>
+        </details>
+
         <h2>Widget a kezdőképernyőn</h2>
-        <details>
+        <details id="widget">
           <summary>Hogyan adom hozzá az OurCents widgetet?</summary>
           <p>A widgettel egy koppintással rögzíthetsz egy kiadást – vagy koppints a „Mondd” gombra, és csak mondd ki. Nem mutat összegeket, és az alkalmazászár ugyanúgy először kéri a feloldást.</p>
           <ul>
@@ -284,7 +312,7 @@
         </details>
 
         <h2>Emlékeztetők</h2>
-        <details>
+        <details id="reminders">
           <summary>Az emlékeztető nem jön meg, vagy késik</summary>
           <p>Sok androidos telefon az akkumulátor kímélése érdekében visszatartja az emlékeztetőket. Az alkalmazás rákérdez
             erre, amikor bekapcsolod az emlékeztetőt, és amíg szükséges, a Beállítások → Emlékeztetők és figyelmeztetések
@@ -308,7 +336,7 @@
         </details>
 
         <h2>Az adataid</h2>
-        <details>
+        <details id="new-phone">
           <summary>Hogyan viszem át az adataimat egy új telefonra?</summary>
           <p>Általában semmit sem kell tenned. Az alkalmazás a telefonodon tárolja az adatait, és ezek a telefonod saját
             mentésének részei: iPhone-on az iCloud-mentésben, vagy amikor a Gyors kezdéssel költözöl új iPhone-ra;
@@ -319,19 +347,19 @@
             Drive-ra, Google Drive-ra vagy e-mailben). Az új telefonon használd a Beállítások → Biztonsági mentés →
             „Visszaállítás mentésből” lehetőséget.</p>
         </details>
-        <details>
+        <details id="lost-phone">
           <summary>Vissza tudjátok állítani az adataimat, ha elveszítem a telefonomat?</summary>
           <p>Nem. Az alkalmazásnak nincs szervere, ezért nekünk soha nincs másolatunk az adataidról. Készíts rendszeresen
             biztonsági mentést, vagy szinkronizálj a pároddal: így az ő telefonján is ott van a közös adataitok
             másolata.</p>
         </details>
-        <details>
+        <details id="delete-data">
           <summary>Hogyan törölhetem az összes adatomat?</summary>
           <p>Beállítások → Adatok → „Minden adat törlése”, vagy távolítsd el az alkalmazást. Az alkalmazás semmit sem tárol szerveren. A telefonod saját mentése (Google vagy iCloud) a következő frissítéséig még tartalmazhat egy korábbi másolatot, és az alkalmazás újratelepítésekor ez a másolat visszakerülhet. Az általad mentett vagy elküldött biztonsági mentések, exportok és szinkronfájlok ott maradnak, ahová tetted őket.</p>
         </details>
 
         <h2>Hangalapú bevitel és segítség</h2>
-        <details>
+        <details id="voice">
           <summary>A hangalapú bevitel nem ért meg</summary>
           <p>Először az összeget mondd, aztán a kategóriát, végül a megjegyzést, például: „4500 élelmiszer szupermarket”.
             Ellenőrizd a telefonod beállításaiban, hogy az OurCents használhatja-e a mikrofont és a
@@ -349,7 +377,7 @@
             → Nyelvek → Beszéd, vagy a Google alkalmazás hangbeállításaiban). iPhone-on internetkapcsolattal mindegyik
             nyelv működik; internet nélkül csak azok, amelyeket az iPhone-od offline is felismer.</p>
         </details>
-        <details>
+        <details id="report-a-problem">
           <summary>Valami nem működik. Hogyan jelezhetem?</summary>
           <p>Az alkalmazásban válaszd a Beállítások → Kapcsolat az ügyfélszolgálattal lehetőséget. Diagnosztikai adatokat
             is küldhetsz: az alkalmazás verzióját, a telefonod típusát és azt, hogy mit csinált az alkalmazás az utóbbi
@@ -367,5 +395,6 @@
     </div>
   </footer>
   <script src="/assets/menu.js" defer></script>
+  <script src="/assets/faq.js" defer></script>
 </body>
 </html>

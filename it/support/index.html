@@ -87,7 +87,7 @@
         </div>
 
         <h2>Condividere con il tuo partner</h2>
-        <details>
+        <details id="pairing">
           <summary>Come configuro la sincronizzazione con il mio partner?</summary>
           <p>Associate i telefoni una volta sola, con un codice di 6 cifre. Serve l’app su entrambi i telefoni.</p>
           <ol>
@@ -102,14 +102,14 @@
           <p>Il codice non viene mai inviato da nessuna parte: i due telefoni lo usano per concordare una chiave che
             conoscono solo loro, e tutto ciò che si scambiano è crittografato con quella chiave.</p>
         </details>
-        <details>
+        <details id="different-wifi">
           <summary>Non siamo sulla stessa rete Wi-Fi. Possiamo associarci lo stesso?</summary>
           <p>Sì: attiva l’hotspot personale su un telefono e collega l’altro telefono: anche quella è una rete Wi-Fi
             in comune. Poi associate i telefoni come al solito, con l’app aperta su entrambi.</p>
           <p>Una volta associati, potete sincronizzare anche senza una rete Wi-Fi in comune, inviando un file: vedi
             “Come sincronizziamo quando non siamo insieme?”</p>
         </details>
-        <details>
+        <details id="syncing">
           <summary>E poi come sincronizziamo?</summary>
           <p>Tocca ⇄ “Sincronizza” nella Panoramica quando vuoi, per esempio una volta al giorno o a fine settimana.
             Con l’app aperta su entrambi i telefoni, un tocco aggiorna tutti e due, senza niente da inviare o
@@ -122,12 +122,12 @@
           <p>Non siete insieme? Quando Sincronizza non raggiunge il telefono del tuo partner, scegli “Invia un file”:
             il tuo partner lo apre nell’app e le sue modifiche tornano a te nello stesso modo.</p>
         </details>
-        <details>
+        <details id="iphone-and-android">
           <summary>La sincronizzazione funziona tra un iPhone e un telefono Android?</summary>
           <p>Sì. L’associazione e la sincronizzazione funzionano tra un iPhone e un telefono Android esattamente come
             tra due iPhone o due telefoni Android: sulla stessa rete Wi-Fi con un tocco, altrimenti con un file.</p>
         </details>
-        <details>
+        <details id="sync-cant-reach">
           <summary>Sincronizza non raggiunge il telefono del mio partner</summary>
           <p>In questo caso l’app ti chiede cosa fare: “Riprova”, “Invia un file” o “Associa di nuovo”. Perché la
             sincronizzazione trovi l’altro telefono, controlla che:</p>
@@ -147,7 +147,7 @@
               di nuovo” e associate i telefoni con un codice, come la prima volta.</li>
           </ul>
         </details>
-        <details>
+        <details id="what-is-shared">
           <summary>Cosa viene condiviso e cosa resta su ciascun telefono?</summary>
           <p>Condivisi: movimenti, categorie, budget, conti e movimenti ricorrenti. Ogni telefono mantiene la propria
             valuta, i promemoria, il blocco app, l’aspetto e Pro.</p>
@@ -162,7 +162,7 @@
             inseriti mantengono il loro numero, quindi correggi i movimenti inseriti nell’altra valuta con l’importo
             giusto.</p>
         </details>
-        <details>
+        <details id="undo-sync">
           <summary>Si può annullare una sincronizzazione?</summary>
           <p>Sì. Apri Impostazioni → Sincronizzazione con il partner e tocca “Annulla l’ultima sincronizzazione”. I
             tuoi dati tornano com’erano subito prima di quella sincronizzazione; anche ciò che hai aggiunto o
@@ -180,7 +180,7 @@
               da backup”.</li>
           </ul>
         </details>
-        <details>
+        <details id="unpair">
           <summary>Come terminiamo l’associazione, o ci associamo con un nuovo telefono?</summary>
           <p>Apri Impostazioni → Sincronizzazione con il partner:</p>
           <ul>
@@ -194,7 +194,7 @@
               tutto ciò che ha aggiunto resta suo.</li>
           </ul>
         </details>
-        <details>
+        <details id="sync-apart">
           <summary>Come sincronizziamo quando non siamo insieme?</summary>
           <p>Invia le tue modifiche in un file, con qualsiasi app di messaggistica, per email o con AirDrop:</p>
           <ol>
@@ -210,7 +210,7 @@
           <p>Il file è crittografato: solo i vostri telefoni associati possono leggerlo. Se non si apre, vedi la
             domanda successiva.</p>
         </details>
-        <details>
+        <details id="sync-file">
           <summary>Un file di sincronizzazione non si apre</summary>
           <ul>
             <li><strong>“Tipo di file non supportato”</strong> (Android, Quick Share): apri il file da “Download”
@@ -225,7 +225,7 @@
               aggiornare l’app, poi associate i telefoni con un codice.</li>
           </ul>
         </details>
-        <details>
+        <details id="partner-pro">
           <summary>Anche il mio partner riceve Pro?</summary>
           <p>No: Pro sblocca l’app sul telefono su cui viene acquistato (e sugli altri tuoi telefoni con lo stesso ID Apple o account Google). Il telefono del tuo partner resta alla versione gratuita.</p>
           <p>Quello che imposti con Pro arriva comunque al tuo partner, perché la sincronizzazione è gratis per tutti: vede tutti i tuoi budget e può modificarli, e le voci dei tuoi movimenti ricorrenti vengono aggiunte su entrambi i telefoni. Sul suo telefono, però, impostare movimenti ricorrenti o più di 3 budget, i conti, le statistiche oltre il mese e i report Excel richiedono Pro anche lì.</p>
@@ -233,23 +233,23 @@
         </details>
 
         <h2>Pro e acquisti</h2>
-        <details>
+        <details id="restore-pro">
           <summary>Come recupero Pro su un nuovo telefono o dopo aver reinstallato l’app?</summary>
           <p>Apri la schermata di Pro (Impostazioni → la scheda Pro) e tocca “Ripristina acquisto”, con lo stesso ID
             Apple o account Google con cui l’hai acquistato.</p>
         </details>
-        <details>
+        <details id="pro-price">
           <summary>Quanto costa Pro?</summary>
           <p>Pro è un acquisto unico, non un abbonamento. L’App Store o Google Play fissano il prezzo nella valuta del tuo Paese, e la schermata di Pro nell’app lo mostra. Il Pro che hai acquistato resta tuo, anche su un nuovo telefono (“Ripristina acquisto”).</p>
         </details>
-        <details>
+        <details id="refund">
           <summary>Posso avere un rimborso?</summary>
           <p>Gli acquisti sono gestiti da Apple e Google, quindi il rimborso si chiede a loro: su iPhone su
             reportaproblem.apple.com, su Android dalla cronologia ordini di Google Play.</p>
         </details>
 
         <h2>Budget e movimenti ricorrenti</h2>
-        <details>
+        <details id="budgets">
           <summary>Come funzionano i budget e gli avvisi budget?</summary>
           <p>Apri la scheda Budget e tocca una categoria per impostarne il budget mensile. La barra mostra quanto ne
             hai già speso, contando le spese di entrambi i telefoni se sincronizzi con il tuo partner. La versione
@@ -262,7 +262,7 @@
             l’avviso. Tocca “Silenzia per …” nell’avviso per silenziarlo per quella categoria fino alla fine del mese;
             per riattivarlo, tocca la categoria nella scheda Budget e scegli “Riattiva”.</p>
         </details>
-        <details>
+        <details id="recurring">
           <summary>Come funzionano i movimenti ricorrenti?</summary>
           <p>Per affitto, abbonamenti o stipendio (Pro): quando aggiungi il movimento, scegli Ripeti → Settimanale,
             Mensile o Annuale. L’app aggiunge ciascuno nel suo giorno quando la apri; se non la apri da un po’,
@@ -272,8 +272,35 @@
             ricorrenti e ciascuno viene aggiunto una sola volta.</p>
         </details>
 
+        <h2>Obiettivi di risparmio</h2>
+        <details id="goals">
+          <summary>Come funzionano gli obiettivi?</summary>
+          <p>Gli obiettivi (Pro) ti aiutano a risparmiare per qualcosa, come una vacanza o un’auto. Nella scheda Budget
+            scegli “Obiettivi” in alto e tocca “Aggiungi obiettivo”: dagli un nome, una cifra e, se vuoi, un mese entro
+            cui raggiungerla. L’obiettivo mostra poi quanto mettere da parte ogni mese.</p>
+          <p>I soldi di un obiettivo stanno su un conto tutto suo, per questo aggiungere un obiettivo attiva i conti. In
+            “Risparmiato su” scegli un conto nuovo con il nome dell’obiettivo (con quanto hai già risparmiato come saldo
+            iniziale) o un conto che hai già.</p>
+          <p>Per mettere da parte, tocca l’obiettivo → “Metti da parte”: è un trasferimento da un altro conto al conto
+            dell’obiettivo, e l’obiettivo mostra a che punto sei, per esempio “200 € di 2.000 €”. Se sincronizzi con il tuo partner, i tuoi obiettivi e i progressi si vedono anche sull’altro telefono; per modificarli serve Pro su quel telefono.</p>
+        </details>
+        <details id="goal-reached">
+          <summary>Cosa succede quando un obiettivo è raggiunto?</summary>
+          <p>Il trasferimento che raggiunge la cifra mostra “🎉 Obiettivo raggiunto”. L’obiettivo viene segnato con ✓
+            Raggiunto, e in Conti il suo conto mostra “Obiettivo raggiunto ✓”.</p>
+          <p>I soldi restano sul conto dell’obiettivo, e puoi spenderli come da qualsiasi conto. Per un viaggio, tocca
+            l’obiettivo → “Usa per i nuovi movimenti”: i nuovi movimenti su questo telefono partono allora da quel conto
+            (“Non usare più per i nuovi movimenti” torna indietro). Se spendi prima di toccare “Obiettivo completato”,
+            l’obiettivo mostra di nuovo la cifra più bassa.</p>
+          <p>Quando hai finito, tocca “Obiettivo completato” sotto l’obiettivo. L’obiettivo sparisce da Obiettivi; il
+            conto e i suoi soldi restano in Conti. Quando il conto è vuoto, o per spostare quello che resta, aprilo in
+            Conti e scegli “Chiudi conto”: quello che resta va su un altro conto con un trasferimento.</p>
+          <p>Per rinunciare a un obiettivo prima di raggiungerlo, toccalo → “Modifica obiettivo” → “Rimuovi obiettivo”.
+            Anche così il conto e i suoi soldi restano.</p>
+        </details>
+
         <h2>Widget della schermata Home</h2>
-        <details>
+        <details id="widget">
           <summary>Come aggiungo il widget di OurCents?</summary>
           <p>Con il widget aggiungi una spesa con un tocco – oppure tocca “Dillo” e dilla semplicemente. Non mostra importi, e il blocco dell’app chiede comunque prima.</p>
           <ul>
@@ -283,7 +310,7 @@
         </details>
 
         <h2>Promemoria</h2>
-        <details>
+        <details id="reminders">
           <summary>Il promemoria non arriva, o arriva in ritardo</summary>
           <p>Molti telefoni Android trattengono i promemoria per risparmiare batteria. L’app te lo chiede quando
             attivi il promemoria, e Impostazioni → Promemoria e avvisi mostra un suggerimento con un link alla
@@ -304,7 +331,7 @@
         </details>
 
         <h2>I tuoi dati</h2>
-        <details>
+        <details id="new-phone">
           <summary>Come trasferisco i miei dati su un nuovo telefono?</summary>
           <p>Di solito non devi fare niente. L’app tiene i dati sul tuo telefono, e fanno parte del backup del
             telefono stesso: su iPhone nel Backup iCloud o quando passi a un nuovo iPhone con Configurazione rapida; su
@@ -314,19 +341,19 @@
             Impostazioni → Backup → “Crea backup” e salva il file (per esempio su iCloud Drive, Google Drive o via
             email). Sul nuovo telefono, usa Impostazioni → Backup → “Ripristina da backup”.</p>
         </details>
-        <details>
+        <details id="lost-phone">
           <summary>Potete recuperare i miei dati se perdo il telefono?</summary>
           <p>No. L’app non ha un server, quindi non abbiamo mai una copia dei tuoi dati. Fai regolarmente un
             backup, oppure sincronizza con il tuo partner: così anche il suo telefono ha una copia dei vostri dati
             condivisi.</p>
         </details>
-        <details>
+        <details id="delete-data">
           <summary>Come cancello tutti i miei dati?</summary>
           <p>Impostazioni → Dati → “Cancella tutti i dati”, oppure disinstalla l’app. L’app non conserva niente su nessun server. Il backup del telefono (Google o iCloud) potrebbe contenere ancora una copia precedente fino al suo prossimo aggiornamento, e reinstallando l’app quella copia può tornare. I file di backup, le esportazioni e i file di sincronizzazione che hai salvato o inviato tu restano dove li hai messi.</p>
         </details>
 
         <h2>Voce e aiuto</h2>
-        <details>
+        <details id="voice">
           <summary>L’inserimento vocale non mi capisce</summary>
           <p>Di’ prima l’importo, poi la categoria e infine una nota, per esempio “45 alimentari supermercato”.
             Controlla nelle Impostazioni del telefono che OurCents possa usare il microfono e il riconoscimento
@@ -345,7 +372,7 @@
             Lingue → Voce, oppure nelle impostazioni vocali dell’app Google). Su iPhone, tutte funzionano con una
             connessione a internet; senza, solo le lingue che il tuo iPhone sa riconoscere offline.</p>
         </details>
-        <details>
+        <details id="report-a-problem">
           <summary>Qualcosa non funziona. Come lo segnalo?</summary>
           <p>Nell’app, vai su Impostazioni → Contatta l’assistenza. Puoi scegliere di includere le info
             diagnostiche: la versione dell’app, il modello del tuo telefono e cosa ha fatto l’app di recente
@@ -363,5 +390,6 @@
     </div>
   </footer>
   <script src="/assets/menu.js" defer></script>
+  <script src="/assets/faq.js" defer></script>
 </body>
 </html>

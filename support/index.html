@@ -87,7 +87,7 @@
         </div>
 
         <h2>Sharing with your partner</h2>
-        <details>
+        <details id="pairing">
           <summary>How do I set up sync with my partner?</summary>
           <p>You pair your phones once, with a 6-digit code. Both of you need the app installed.</p>
           <ol>
@@ -102,14 +102,14 @@
           <p>The code is never sent anywhere: the two phones use it to agree on a key that only they know, and
             everything they exchange is encrypted with it.</p>
         </details>
-        <details>
+        <details id="different-wifi">
           <summary>We’re not on the same Wi-Fi. Can we still pair?</summary>
           <p>Yes: turn on one phone’s personal hotspot and connect the other phone to it – that’s a shared Wi-Fi too.
             Then pair as usual, with the app open on both phones.</p>
           <p>Once you’re paired, you can also sync without a shared Wi-Fi, by sending a file: see “How can we sync
             when we’re not together?”</p>
         </details>
-        <details>
+        <details id="syncing">
           <summary>How do we sync after that?</summary>
           <p>Tap ⇄ “Sync” on the Overview whenever you like, for example once a day or at the end of the week. With
             the app open on both phones, one tap updates both, with nothing to send or accept:</p>
@@ -121,12 +121,12 @@
           <p>Not together? When Sync can’t reach your partner’s phone, choose “Send a file”: your partner opens it in
             the app and their changes come back the same way.</p>
         </details>
-        <details>
+        <details id="iphone-and-android">
           <summary>Does sync work between an iPhone and an Android phone?</summary>
           <p>Yes. Pairing and Sync work the same between an iPhone and an Android phone as between two iPhones or two
             Android phones: on the same Wi-Fi with one tap, otherwise with a file.</p>
         </details>
-        <details>
+        <details id="sync-cant-reach">
           <summary>Sync can’t reach my partner’s phone</summary>
           <p>The app then asks what to do: “Try again”, “Send a file” or “Pair again”. For Sync to find the other phone,
             check:</p>
@@ -144,7 +144,7 @@
               like the first time.</li>
           </ul>
         </details>
-        <details>
+        <details id="what-is-shared">
           <summary>What is shared, and what stays on each phone?</summary>
           <p>Shared: transactions, categories, budgets, accounts and recurring transactions. Each phone keeps its own
             currency, reminders, app lock, appearance and Pro.</p>
@@ -158,7 +158,7 @@
           <p>Already synced with different currencies? Switch one phone to the other’s currency. Amounts already
             entered keep their numbers, so edit the entries made in the other currency to the right amount.</p>
         </details>
-        <details>
+        <details id="undo-sync">
           <summary>Can we undo a sync?</summary>
           <p>Yes. Open Settings → Partner sync and tap “Undo last sync”. Your data goes back to how it was right before
             that sync; anything you added or changed since then is undone too.</p>
@@ -172,7 +172,7 @@
               backup”.</li>
           </ul>
         </details>
-        <details>
+        <details id="unpair">
           <summary>How do we unpair, or pair with a new phone?</summary>
           <p>Open Settings → Partner sync:</p>
           <ul>
@@ -184,7 +184,7 @@
               a code, like the first time. With your partner’s new phone, everything they added stays theirs.</li>
           </ul>
         </details>
-        <details>
+        <details id="sync-apart">
           <summary>How can we sync when we’re not together?</summary>
           <p>Send your changes as a file, with any messaging app, email or AirDrop:</p>
           <ol>
@@ -199,7 +199,7 @@
           <p>The file is encrypted: only your paired phones can read it. If it doesn’t open, see the next
             question.</p>
         </details>
-        <details>
+        <details id="sync-file">
           <summary>A sync file doesn’t open</summary>
           <ul>
             <li><strong>“Unsupported file type”</strong> (Android, Quick Share): tap “View downloads”, then the file,
@@ -213,7 +213,7 @@
               app, then pair your phones with a code.</li>
           </ul>
         </details>
-        <details>
+        <details id="partner-pro">
           <summary>Does my partner get Pro too?</summary>
           <p>No: Pro unlocks the app on the phone it’s bought on (and on your other phones with the same Apple ID or Google account). Your partner’s phone stays on the free plan.</p>
           <p>What you set up with Pro still reaches your partner, because partner sync is free for everyone: they see all your budgets and can change them, and the entries of your recurring transactions are added on both phones. On their own phone, though, setting up recurring transactions or more than 3 budgets, wallets and bank accounts, statistics beyond the month and Excel reports need Pro there too.</p>
@@ -221,23 +221,23 @@
         </details>
 
         <h2>Pro and purchases</h2>
-        <details>
+        <details id="restore-pro">
           <summary>How do I get Pro back on a new phone or after reinstalling?</summary>
           <p>Open the Pro screen (Settings → the Pro card) and tap “Restore purchase”, signed in with the same Apple ID
             or Google account you bought it with.</p>
         </details>
-        <details>
+        <details id="pro-price">
           <summary>How much does Pro cost?</summary>
           <p>Pro is a one-time purchase, not a subscription. The App Store or Google Play sets the price in your country’s currency, and the Pro screen in the app shows it. Pro you’ve bought stays yours, also on a new phone (“Restore purchase”).</p>
         </details>
-        <details>
+        <details id="refund">
           <summary>Can I get a refund?</summary>
           <p>Purchases are handled by Apple and Google, so refunds are requested from them: on iPhone at
             reportaproblem.apple.com, on Android through Google Play’s order history.</p>
         </details>
 
         <h2>Budgets and recurring transactions</h2>
-        <details>
+        <details id="budgets">
           <summary>How do budgets and budget alerts work?</summary>
           <p>Open the Budgets tab and tap a category to set its monthly budget. The bar shows how much of it is spent,
             counting the expenses from both phones if you sync with your partner. The free version has up to 3 budgets;
@@ -250,7 +250,7 @@
             …” on the alert to silence it for that category until the month ends; to turn it back on, tap the category
             on the Budgets tab and choose “Turn back on”.</p>
         </details>
-        <details>
+        <details id="recurring">
           <summary>How do recurring transactions work?</summary>
           <p>For rent, subscriptions or a salary (Pro): when you add the transaction, choose Repeat → Weekly, Monthly or
             Yearly. The app adds each one on its day when you open it; if you haven’t opened it for a while, the
@@ -259,8 +259,36 @@
             sync, both phones know the same recurring transactions, and each one is added only once.</p>
         </details>
 
+        <h2>Savings goals</h2>
+        <details id="goals">
+          <summary>How do savings goals work?</summary>
+          <p>Goals (Pro) help you save up for something, like a holiday or a car. On the Budgets tab, choose Goals at the
+            top and tap “Add goal”: give it a name, a target and, if you like, a month to reach it by. The goal then
+            shows how much to put aside each month to get there.</p>
+          <p>A goal’s money is kept in an account of its own, so adding a goal turns on Accounts. Under “Saved in”,
+            choose a new account named like the goal (with what you’ve already saved as its starting balance) or an
+            account you already have.</p>
+          <p>To put money aside, tap the goal → “Add money”: that’s a transfer from another account into the goal’s
+            account, and the goal shows how far you are, e.g. “€200 of €2,000”. With partner sync, your partner sees
+            your goals and their progress too; changing them needs Pro on their phone.</p>
+        </details>
+        <details id="goal-reached">
+          <summary>What happens when a goal is reached?</summary>
+          <p>The transfer that reaches the target shows “🎉 Goal reached”. The goal is then marked ✓ Reached, and in
+            Accounts its account shows “Goal reached ✓”.</p>
+          <p>The money stays in the goal’s account, and you can spend from it like from any account. For a trip, tap the
+            goal → “Use for new transactions”: new transactions on this phone then start in that account (“Stop using
+            for new transactions” switches back). If you spend before you tap “Goal done”, the goal shows the lower
+            amount again.</p>
+          <p>When you’re finished, tap “Goal done” under the goal. It removes the goal from Goals; the account and its
+            money stay in Accounts. When the account is empty, or to move what’s left, open it in Accounts and choose
+            “Close account”: what’s left goes to another account as a transfer.</p>
+          <p>To give up a goal before it’s reached, tap it → “Edit goal” → “Remove goal”. That also keeps the account and
+            its money.</p>
+        </details>
+
         <h2>Home-screen widget</h2>
-        <details>
+        <details id="widget">
           <summary>How do I add the OurCents widget?</summary>
           <p>The widget adds an expense with one tap – or tap Say it and just say it. It shows no amounts, and the app lock still asks first.</p>
           <ul>
@@ -270,7 +298,7 @@
         </details>
 
         <h2>Reminders</h2>
-        <details>
+        <details id="reminders">
           <summary>The reminder doesn’t come, or comes late</summary>
           <p>Many Android phones hold back reminders to save battery. The app asks about this when you turn the reminder
             on, and Settings → Reminders &amp; alerts shows a tip with a link to the app’s page in your phone’s settings while it’s needed. In your
@@ -290,7 +318,7 @@
         </details>
 
         <h2>Your data</h2>
-        <details>
+        <details id="new-phone">
           <summary>How do I move my data to a new phone?</summary>
           <p>Usually you don’t have to do anything. The app keeps its data on your phone, and it is part of your phone’s
             own backup: on iPhone in iCloud Backup or when you move to a new iPhone with Quick Start; on Android in
@@ -300,18 +328,18 @@
             “Create backup” and save the file (for example to iCloud Drive, Google Drive or email). On the new phone,
             use Settings → Backup → “Restore from backup”.</p>
         </details>
-        <details>
+        <details id="lost-phone">
           <summary>Can you recover my data if I lose my phone?</summary>
           <p>No. The app has no server, so we never have a copy of your data. Make a backup regularly, or sync with
             your partner: their phone then has a copy of your shared data too.</p>
         </details>
-        <details>
+        <details id="delete-data">
           <summary>How do I delete all my data?</summary>
           <p>Settings → Data → “Erase all data”, or uninstall the app. The app keeps nothing on any server. Your phone’s own backup (Google or iCloud) may still contain an older copy until it is next updated, and reinstalling the app can bring that copy back. Backup files, exports and sync files you saved or sent yourself stay where you put them.</p>
         </details>
 
         <h2>Voice and help</h2>
-        <details>
+        <details id="voice">
           <summary>Voice entry doesn’t understand me</summary>
           <p>Say the amount first, then the category, then a note, for example “45 groceries supermarket”. Check that OurCents
             may use the microphone and speech recognition in your phone’s Settings.</p>
@@ -328,7 +356,7 @@
             the Google app’s voice settings). On iPhone, all eight work with an internet connection; without one, only
             the languages your iPhone can recognize offline.</p>
         </details>
-        <details>
+        <details id="report-a-problem">
           <summary>Something isn’t working. How do I report it?</summary>
           <p>In the app, go to Settings → Contact support. You can choose to include diagnostic info: the app version,
             your phone model and what the app did recently (screens, syncs, errors), never your amounts, notes or names.
@@ -345,5 +373,6 @@
     </div>
   </footer>
   <script src="/assets/menu.js" defer></script>
+  <script src="/assets/faq.js" defer></script>
 </body>
 </html>
